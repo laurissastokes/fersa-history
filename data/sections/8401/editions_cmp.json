@@ -1,0 +1,288 @@
+[
+ {
+  "edition": "1994",
+  "expected_version": "103-353",
+  "best_match": "103-353",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1995",
+  "expected_version": "103-353",
+  "best_match": "103-353",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1996",
+  "expected_version": "104-208",
+  "best_match": "104-208",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1997",
+  "expected_version": "104-208",
+  "best_match": "104-208",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1998",
+  "expected_version": "105-261",
+  "best_match": "105-261",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1999",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2000",
+  "expected_version": "106-571",
+  "best_match": "106-571",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2002",
+  "expected_version": "106-571",
+  "best_match": "106-571",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2003",
+  "expected_version": "108-176",
+  "best_match": "108-176",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2004",
+  "expected_version": "108-176",
+  "best_match": "108-176",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2005",
+  "expected_version": "108-176",
+  "best_match": "108-176",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2006",
+  "expected_version": "108-176",
+  "best_match": "108-176",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2007",
+  "expected_version": "110-161",
+  "best_match": "110-161",
+  "best_ratio": 0.98901,
+  "identical": false,
+  "credit_missing": [
+   "110-181"
+  ],
+  "diff": [
+   "--- rebuilt after Pub. L. 110-161",
+   "+++ U.S.C. 2007 ed.",
+   "-and includes service as a cadet at the United States Military Academy, the United States Air Force Academy, or the United States Coast Guard Academy, or as a midshipman at the United States Naval Academy, but does not include service in the National Guard except when ordered to active duty in the service of the United States or full-time National Guard duty (as such term is defined in section 101(d) of title 10) if such service interrupts creditable civilian service under this subchapter and is followed by reemployment in accordance with chapter 43 of title 38 that occurs on or after August 1, 1990;",
+   "+but does not include service in the National Guard except when ordered to active duty in the service of the United States or full-time National Guard duty (as such term is defined in section 101(d) of title 10) if such service interrupts creditable civilian service under this subchapter and is followed by reemployment in accordance with chapter 43 of title 38 that occurs on or after August 1, 1990;"
+  ]
+ },
+ {
+  "edition": "2008",
+  "expected_version": "110-161",
+  "best_match": "110-161",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2009",
+  "expected_version": "111-84",
+  "best_match": "111-84",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2010",
+  "expected_version": "111-84",
+  "best_match": "111-84",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2011",
+  "expected_version": "111-84",
+  "best_match": "111-84",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2012",
+  "expected_version": "112-96",
+  "best_match": "112-96",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2013",
+  "expected_version": "113-67",
+  "best_match": "113-67",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2014",
+  "expected_version": "113-67",
+  "best_match": "113-67",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2015",
+  "expected_version": "113-67",
+  "best_match": "113-67",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2016",
+  "expected_version": "113-67",
+  "best_match": "113-67",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2017",
+  "expected_version": "113-67",
+  "best_match": "113-67",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2018",
+  "expected_version": "113-67",
+  "best_match": "113-67",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2019",
+  "expected_version": "113-67",
+  "best_match": "113-67",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2020",
+  "expected_version": "116-126",
+  "best_match": "116-126",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2021",
+  "expected_version": "116-126",
+  "best_match": "116-126",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2022",
+  "expected_version": "116-126",
+  "best_match": "116-126",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2023",
+  "expected_version": "116-126",
+  "best_match": "116-126",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2024",
+  "expected_version": "116-126",
+  "best_match": "116-126",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2025",
+  "expected_version": "116-126",
+  "best_match": "116-126",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ }
+]

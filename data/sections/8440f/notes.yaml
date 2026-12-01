@@ -1,0 +1,24 @@
+# Notes for 5 U.S.C. § 8440f (Maximum percentage allowable for certain participants).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+106-554:
+  name: Consolidated Appropriations Act, 2001
+  effective: pay periods beginning in fiscal year 2001 (table)
+  notes:
+  - "Enacted by reference: H.R. 5666, set out in the appendix to the Act."
+  - "Sets the yearly caps used by §§ 8440a–8440e. The same table was added to § 8432(b) for FERS employees and to § 8351(b) for CSRS employees."
+  why_none: "The conference report says only that it “includes a new provision regarding limitations on Federal Thrift Savings Plan contributions” (H.R. Conf. Rep. No. 106-1033)."
+107-304:
+  name: "Act to amend title 5 to allow catch-up contributions to the Thrift Savings Plan (no short title)"
+  effective: "at the earliest practicable date, as set by the Executive Director"
+  changed:
+  - designated existing text as (a)
+  - added (b)
+  why:
+  - quote: "Congress must change laws limiting contributions to the TSP before eligible federal employees can take advantage of the catch-up provisions of the Tax Relief Act."
+    cite: H.R. Rep. No. 107-686, at 2 (2002)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-107hrpt686/pdf/CRPT-107hrpt686.pdf#page=2"
+    provision: (b)

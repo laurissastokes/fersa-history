@@ -1,0 +1,92 @@
+{
+ "note": null,
+ "versions": [
+  {
+   "label": "S. 1527, as introduced",
+   "date": "1985-07-30",
+   "file": "Part 1 › Bills › S 1527, 99th Cong., 1st Sess. (July 30 (legislative day, July 16), 1985).pdf",
+   "chamber": "Senate",
+   "id": "s1527_is",
+   "bill_secs": [
+    "8494"
+   ],
+   "lines": [
+    "§ 8494. Investment policy",
+    "The Board shall develop investment policies under section 8491(c)(1) of this title which provide for—",
+    "(1) prudent investments suitable for accumulating funds for payment of retirement income;",
+    "(2) investment strategies which do not require a significant level of active investment decisionmaking in the case of the investment funds established under subparagraphs (B) and (C) of section 8427(b)(1) of this title;",
+    "(3) low administrative costs; and",
+    "(4) investments likely to receive broad acceptance by participants and the public."
+   ],
+   "href": "files/1985-07-30-S1527-introduced.pdf"
+  },
+  {
+   "label": "S. 1527, as reported (S. Rept. 99-166)",
+   "date": "1985-10-30",
+   "file": "Part 1 › Bills › S 1527 [Report No. 99-166], 99th Cong., 1st Sess. (Oct. 30 (legislative day, Oct. 28), 1985).pdf",
+   "chamber": "Senate",
+   "note": "Reported with an amendment in the nature of a substitute. The struck-through original text matches the introduced bill (checked word by word, allowing for OCR noise in the struck type); the italic substitute is shown here.",
+   "id": "s1527_rs",
+   "bill_secs": [
+    "8495"
+   ],
+   "lines": [
+    "§ 8495. Investment policy",
+    "The Board shall develop investment policies under section 8491(c)(1) of this title which provide for—",
+    "(1) prudent investments suitable for accumulating funds for payment of retirement income;",
+    "(2) low administrative costs; and",
+    "(3) investments likely to receive broad acceptance by participants and the public, taking into consideration the views of the Employee Advisory Committee."
+   ],
+   "href": "files/1985-10-30-S1527-reported.pdf"
+  },
+  {
+   "label": "H.R. 3660, as introduced",
+   "date": "1985-10-31",
+   "file": "Part 1 › Bills › HR 3660, 99th Cong., 1st Sess. (Oct. 31, 1985).pdf",
+   "chamber": "House",
+   "id": "hr3660_ih",
+   "bill_secs": [
+    "8475"
+   ],
+   "lines": [
+    "§ 8475. Investment policies",
+    "The Board shall develop investment policies under section 8472(e)(2) of this title which provide for—",
+    "(1) prudent investments suitable for accumulating funds for payment of retirement income;",
+    "(2) low administrative costs; and",
+    "(3) taking into consideration the views of the Employee Thrift Advisory Committee."
+   ],
+   "href": "files/1985-10-31-HR3660-introduced.pdf"
+  },
+  {
+   "label": "H.R. 2672, Senate amendment",
+   "date": "1985-11-14",
+   "file": "Part 1 › Bills › HR 2672, 99th Cong. 1st Sess. (Nov. 14 (legislative day, Nov. 12), 1985).pdf",
+   "chamber": "Senate",
+   "note": "The Senate passed H.R. 2672 with an amendment replacing its text with the Senate retirement bill. H.R. 2672 itself began as an unrelated House bill (Rep. Guarini, introduced June 5, 1985; passed the House July 8, 1985) to rename the New York International and Bulk Mail Center in Jersey City as the \"New Jersey International and Bulk Mail Center\" and to dedicate \"Michael McDermott Place\". A similar naming bill, H.R. 593, had passed the House in the 98th Congress (June 6, 1983). Both are in Part 1 › Bills; the June 5, 1985 file is labeled \"HR 2762\" but the bill printed is H.R. 2672.",
+   "id": "hr2672_eas",
+   "bill_secs": [
+    "8495"
+   ],
+   "lines": [
+    "§ 8495. Investment policy",
+    "The Board shall develop investment policies under section 8491(c)(1) of this title which provide for—",
+    "(1) prudent investments suitable for accumulating funds for payment of retirement income; and",
+    "(2) low administrative costs."
+   ],
+   "href": "files/1985-11-14-HR2672-Senate-amendment.pdf"
+  },
+  {
+   "id": "conf",
+   "label": "Conference agreement (H. Rept. 99-606)",
+   "date": "1986-05-16",
+   "chamber": "Conference",
+   "lines": [
+    "§ 8475. Investment policies",
+    "The Board shall develop investment policies under section 8472(f)(1) of this title which provide for—",
+    "(1) prudent investments suitable for accumulating funds for payment of retirement income; and",
+    "(2) low administrative costs."
+   ],
+   "note": "Same text as enacted (S. Con. Res. 142 made no change to this section)."
+  }
+ ]
+}

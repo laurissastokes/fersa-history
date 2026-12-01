@@ -1,0 +1,41 @@
+# Notes for 5 U.S.C. § 8439 (Accounting and information).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+99-335:
+  name: Federal Employees' Retirement System Act of 1986
+104-208:
+  name: "Omnibus Consolidated Appropriations Act, 1997 (Thrift Savings Plan provisions)"
+  why:
+  - quote: "Therefore, it is appropriate to require the participant to sign the same acknowledgment of risk statement prior to investing in either of these funds."
+    cite: S. Rep. No. 104-274, at 5 (1996)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-104srpt274/pdf/CRPT-104srpt274.pdf#page=8"
+    in_zip: "Part 5 › 1996 Omnibus Consolidated Appropriations Act › Senate Report 104-274.pdf"
+    caveat: "Describes S. 1080 as reported by the Senate committee. Its provisions were later enacted as part of Pub. L. 104-208."
+104-316:
+  name: General Accounting Office Act of 1996
+  why:
+  - quote: "Subsection (j) deletes the requirement that copies of annual financial audits of the Thrift Savings Fund by a qualified public accountant be sent to GAO."
+    cite: "142 Cong. Rec. H9947 (daily ed. Sept. 4, 1996) (section-by-section analysis inserted by Rep. LaTourette)"
+    link: "https://www.govinfo.gov/content/pkg/CREC-1996-09-04/pdf/CREC-1996-09-04-pt1-PgH9940-2.pdf"
+106-361:
+  name: "Act to allow rollovers into the Thrift Savings Plan and to end certain waiting periods (H.R. 208; no short title)"
+  effective: "earliest practicable date after Sept. 30, 2000, as set by the Executive Director"
+  flags:
+  - "Shown before Pub. L. 106-65, though enacted later: it took effect first, and the Code applies it first."
+106-65:
+  name: National Defense Authorization Act for Fiscal Year 2000
+  effective: 180 days after Oct. 30, 2000, unless postponed
+  flags:
+  - "One instruction could not be carried out: it strikes “under section 8432(c)(1) of this title” from (a)(1), but Pub. L. 106-361 had already removed those words. The Code notes the same."
+108-469:
+  name: Thrift Savings Plan Open Elections Act of 2004
+111-31:
+  name: Thrift Savings Plan Enhancement Act of 2009
+  flags:
+  - "The law marks the end of the text to be replaced with “shall sign an acknowledgment”; the section spells it “acknowledgement”. The Code makes the change as the probable intent of Congress, and so does this text."
+113-255:
+  name: Smart Savings Act
+  effective: Sept. 5, 2015 (effective date of the implementing guidance)

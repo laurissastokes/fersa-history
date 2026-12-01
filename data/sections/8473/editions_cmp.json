@@ -1,0 +1,454 @@
+[
+ {
+  "edition": "1994",
+  "expected_version": "103-89",
+  "best_match": "103-89",
+  "best_ratio": 0.95833,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 103-89",
+   "+++ U.S.C. 1994 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "1995",
+  "expected_version": "103-89",
+  "best_match": "103-89",
+  "best_ratio": 0.95833,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 103-89",
+   "+++ U.S.C. 1995 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "1996",
+  "expected_version": "103-89",
+  "best_match": "103-89",
+  "best_ratio": 0.95833,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 103-89",
+   "+++ U.S.C. 1996 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "1997",
+  "expected_version": "103-89",
+  "best_match": "103-89",
+  "best_ratio": 0.95833,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 103-89",
+   "+++ U.S.C. 1997 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "1998",
+  "expected_version": "103-89",
+  "best_match": "103-89",
+  "best_ratio": 0.95833,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 103-89",
+   "+++ U.S.C. 1998 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "1999",
+  "expected_version": "106-65",
+  "best_match": "103-89",
+  "best_ratio": 0.95833,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 1999 ed.",
+   "-(a) The Board shall establish an Employee Thrift Advisory Council. The Council shall be composed of 15 members appointed by the Chairman of the Board in accordance with subsection (b).",
+   "-(b) The Chairman shall appoint 15 members of the Council, of whom\u2014",
+   "+(a) The Board shall establish an Employee Thrift Advisory Council. The Council shall be composed of 14 members appointed by the Chairman of the Board in accordance with subsection (b).",
+   "+(b) The Chairman shall appoint 14 members of the Council, of whom\u2014",
+   "-(8) 1 shall be appointed to represent the organization representing the largest number of supervisors and management officials (as defined by section 7103(a));",
+   "-(9) 1 shall be appointed to represent the organization representing the largest number of members of the Senior Executive Service; and",
+   "-(10) 1 shall be appointed to represent participants (under section 8440e) who are members of the uniformed services.",
+   "+(8) 1 shall be appointed to represent the organization representing the largest number of supervisors and management officials (as defined by section 7103(a)); and",
+   "+(9) 1 shall be appointed to represent the organization representing the largest number of members of the Senior Executive Service.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2000",
+  "expected_version": "106-65",
+  "best_match": "103-89",
+  "best_ratio": 0.95833,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2000 ed.",
+   "-(a) The Board shall establish an Employee Thrift Advisory Council. The Council shall be composed of 15 members appointed by the Chairman of the Board in accordance with subsection (b).",
+   "-(b) The Chairman shall appoint 15 members of the Council, of whom\u2014",
+   "+(a) The Board shall establish an Employee Thrift Advisory Council. The Council shall be composed of 14 members appointed by the Chairman of the Board in accordance with subsection (b).",
+   "+(b) The Chairman shall appoint 14 members of the Council, of whom\u2014",
+   "-(8) 1 shall be appointed to represent the organization representing the largest number of supervisors and management officials (as defined by section 7103(a));",
+   "-(9) 1 shall be appointed to represent the organization representing the largest number of members of the Senior Executive Service; and",
+   "-(10) 1 shall be appointed to represent participants (under section 8440e) who are members of the uniformed services.",
+   "+(8) 1 shall be appointed to represent the organization representing the largest number of supervisors and management officials (as defined by section 7103(a)); and",
+   "+(9) 1 shall be appointed to represent the organization representing the largest number of members of the Senior Executive Service.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2002",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2002 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2003",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2003 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2004",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2004 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2005",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2005 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2006",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2006 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2007",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2007 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2008",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2008 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2009",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2009 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2010",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2010 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2011",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2011 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2012",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2012 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2013",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2013 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2014",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2014 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2015",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2015 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2016",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2016 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2017",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2017 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2018",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2018 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2019",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2019 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2020",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2020 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2021",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2021 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2022",
+  "expected_version": "117-286",
+  "best_match": "117-286",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 117-286",
+   "+++ U.S.C. 2022 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2023",
+  "expected_version": "117-286",
+  "best_match": "117-286",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 117-286",
+   "+++ U.S.C. 2023 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2024",
+  "expected_version": "117-286",
+  "best_match": "117-286",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 117-286",
+   "+++ U.S.C. 2024 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ },
+ {
+  "edition": "2025",
+  "expected_version": "117-286",
+  "best_match": "117-286",
+  "best_ratio": 0.96,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 117-286",
+   "+++ U.S.C. 2025 ed.",
+   "-(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment",
+   "+(3)(A) A vacancy in the Council shall be filled in the manner in which the original appointment was made and shall be subject to any conditions which applied with respect to the original appointment."
+  ]
+ }
+]

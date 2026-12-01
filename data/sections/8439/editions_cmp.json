@@ -1,0 +1,309 @@
+[
+ {
+  "edition": "1994",
+  "expected_version": "99-335",
+  "best_match": "99-335",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1995",
+  "expected_version": "99-335",
+  "best_match": "99-335",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1996",
+  "expected_version": "104-316",
+  "best_match": "104-316",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1997",
+  "expected_version": "104-316",
+  "best_match": "104-316",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1998",
+  "expected_version": "104-316",
+  "best_match": "104-316",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1999",
+  "expected_version": "106-65",
+  "best_match": "104-316",
+  "best_ratio": 1.0,
+  "identical": false,
+  "credit_missing": [
+   "106-361"
+  ],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 1999 ed.",
+   "-(a)(1) The Executive Director shall establish and maintain an account for each individual who makes contributions or for whom contributions are made under section 8432 of this title or who makes contributions to the Thrift Savings Fund.",
+   "+(a)(1) The Executive Director shall establish and maintain an account for each individual for whom contributions are made under section 8432(c)(1) of this title or who makes contributions to the Thrift Savings Fund under section 8351 of this title.",
+   "-(i) all contributions made to the Thrift Savings Fund by the individual;",
+   "-(ii) all contributions made to such Fund for the benefit of the individual; and",
+   "+(i) all contributions made to the Thrift Savings Fund by the individual under section 8432(a) or 8351 of this title;",
+   "+(ii) all contributions made to such Fund for the benefit of the individual under section 8432(c) of this title; and",
+   "-(2) Information under this subsection shall be provided at least 30 calendar days before the beginning of each election period under section 8432(b)(1)(A) of this title, and in a manner designed to facilitate informed decisionmaking with respect to elections under sections 8432 and 8438 of this title. Nothing in this paragraph shall be considered to limit the dissemination of information only to the times required under the preceding sentence.",
+   "+(2) Information under this subsection shall be provided at least 30 calendar days before the beginning of each election period under section 8432(b)(1)(A) of this title, and in a manner designed to facilitate informed decisionmaking with respect to elections under sections 8432 and 8438 of this title."
+  ]
+ },
+ {
+  "edition": "2000",
+  "expected_version": "106-65",
+  "best_match": "106-361",
+  "best_ratio": 1.0,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2000 ed.",
+   "-(a)(1) The Executive Director shall establish and maintain an account for each individual who makes contributions or for whom contributions are made under section 8432 of this title or who makes contributions to the Thrift Savings Fund.",
+   "+(a)(1) The Executive Director shall establish and maintain an account for each individual who makes contributions or for whom contributions are made under section 8432 of this title or who makes contributions to the Thrift Savings Fund under section 8351 of this title.",
+   "-(i) all contributions made to the Thrift Savings Fund by the individual;",
+   "-(ii) all contributions made to such Fund for the benefit of the individual; and",
+   "+(i) all contributions made to the Thrift Savings Fund by the individual under section 8432(a) or 8351 of this title;",
+   "+(ii) all contributions made to such Fund for the benefit of the individual under section 8432(c) of this title; and"
+  ]
+ },
+ {
+  "edition": "2002",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2003",
+  "expected_version": "106-65",
+  "best_match": "106-65",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2004",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2005",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2006",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2007",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2008",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2009",
+  "expected_version": "111-31",
+  "best_match": "111-31",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2010",
+  "expected_version": "111-31",
+  "best_match": "111-31",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2011",
+  "expected_version": "111-31",
+  "best_match": "111-31",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2012",
+  "expected_version": "111-31",
+  "best_match": "111-31",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2013",
+  "expected_version": "111-31",
+  "best_match": "111-31",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2014",
+  "expected_version": "113-255",
+  "best_match": "111-31",
+  "best_ratio": 1.0,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 113-255",
+   "+++ U.S.C. 2014 ed.",
+   "-(d)(1) Each employee, Member, former employee, or former Member who elects to invest in any investment fund or option under this chapter, other than the Government Securities Investment Fund, shall sign an acknowledgement prescribed by the Executive Director which states that the employee, Member, former employee, or former Member understands that an investment in any such fund or option is made at the employee's, Member's, former employee's, or former Member's risk, that the employee, Member, former employee, or former Member is not protected by the Government against any loss on such investment, and that a return on such investment is not guaranteed by the Government.",
+   "-(2) Prior to enrollment in the Thrift Savings Fund, or as soon as practicable thereafter, an individual who is automatically enrolled pursuant to section 8432(b)(2) shall receive the risk acknowledgment information described under paragraph (1).",
+   "+(d) Each employee, Member, former employee, or former Member who elects to invest in any investment fund or option under this chapter, other than the Government Securities Investment Fund, shall sign an acknowledgement prescribed by the Executive Director which states that the employee, Member, former employee, or former Member understands that an investment in any such fund or option is made at the employee's, Member's, former employee's, or former Member's risk, that the employee, Member, former employee, or former Member is not protected by the Government against any loss on such investment, and that a return on such investment is not guaranteed by the Government."
+  ]
+ },
+ {
+  "edition": "2015",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2016",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2017",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2018",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2019",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2020",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2021",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2022",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2023",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2024",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2025",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ }
+]

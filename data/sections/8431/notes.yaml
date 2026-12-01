@@ -1,0 +1,14 @@
+# Notes for 5 U.S.C. § 8431 (Certain transfers to be treated as a separation).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+106-168:
+  name: "Foster Care Independence Act of 1999, title II (Federal Reserve Board Retirement Portability Act, § 203(a))"
+  effective: "transfers before, on, or after Dec. 12, 1999 (an earlier transfer is treated as made on Dec. 12, 1999)"
+  why:
+  - quote: "employees who transfer to the Board and commence participation in the Federal Reserve’s retirement plan may not withdraw the funds in their TSP accounts."
+    cite: H.R. Rep. No. 106-53, at 5 (1999)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-106hrpt53/pdf/CRPT-106hrpt53.pdf#page=5"
+    caveat: "Describes H.R. 807 (Federal Reserve Board Retirement Portability Act) as reported. It was enacted as title II of Pub. L. 106-168."

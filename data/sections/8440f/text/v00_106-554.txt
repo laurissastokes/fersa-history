@@ -1,0 +1,9 @@
+§ 8440f. Maximum percentage allowable for certain participants
+The maximum percentage allowable under this section shall be determined in accordance with the following table:
+[table] In the case of a pay period beginning in fiscal year: | The maximum percentage allowable is:
+[table] 2001 | 6
+[table] 2002 | 7
+[table] 2003 | 8
+[table] 2004 | 9
+[table] 2005 | 10
+[table] 2006 or thereafter | 100.

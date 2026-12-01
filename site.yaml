@@ -1,0 +1,4 @@
+# Settings for the site build.
+# repository: the GitHub "owner/name" of this repository. Used for the "Suggest an explanation" links.
+# If you rename the repository, change it here too.
+repository: laurissastokes/fersa-history

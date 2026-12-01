@@ -1,0 +1,9 @@
+# Notes for 5 U.S.C. § 8475 (Investment policies).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+99-335:
+  name: Federal Employees' Retirement System Act of 1986 (§ 101(a))
+  effective: Jan. 1, 1987

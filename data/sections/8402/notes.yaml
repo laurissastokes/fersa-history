@@ -1,0 +1,72 @@
+# Notes for 5 U.S.C. § 8402 (Federal Employees' Retirement System; exclusions).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+99-335:
+  name: Federal Employees' Retirement System Act of 1986 (§ 101(a))
+  effective: Jan. 1, 1987
+99-556:
+  name: "Federal Employees' Retirement System Technical Corrections Act of 1986 (§ 116)"
+  effective: Jan. 1, 1987
+  changed:
+  - added (c)(5), (6)
+100-238:
+  name: FERS technical corrections (§ 130)
+  changed:
+  - (b) closing text
+  - added (d)
+100-659:
+  name: "Retirement and Survivors' Annuities for Bankruptcy Judges and Magistrates Act of 1988 (§ 6(c))"
+  effective: Nov. 15, 1988
+101-94:
+  name: Court of Veterans Appeals Judges Retirement Act (§ 102(b))
+101-474:
+  name: "Administrative Office of the United States Courts Personnel Act of 1990 (§ 5(p))"
+  changed:
+  - added (c)(7)
+101-650:
+  name: Judicial Improvements Act of 1990 (§§ 306(e)(3), 321)
+  effective: "(g): Claims Court judges in active service on or after Dec. 1, 1990"
+  notes:
+  - "The “magistrate judge” change in (e) comes from § 321, which renamed U.S. magistrates by a general rule rather than by amending this section. The Code’s editors first printed it here in the 2000 edition, so the 1994–1999 editions still read “magistrate”."
+102-40:
+  name: "Department of Veterans Affairs Health-Care Personnel Act of 1991 (§ 402(d)(2))"
+  notes:
+  - "Section 402 renumbered title 38 and said references elsewhere to the old section numbers mean the new ones. The Code’s editors changed “4096” to “7296” in (f) on that basis."
+102-198:
+  name: "Technical corrections to the Judicial Improvements Act of 1990 (§ 7(d))"
+102-572:
+  name: Federal Courts Administration Act of 1992 (§ 902(b)(1))
+  effective: Oct. 29, 1992
+  notes:
+  - "Section 902(b) renamed the Claims Court by a general rule; the Code’s editors substituted the new name in (g)."
+104-53:
+  name: Legislative Branch Appropriations Act, 1996 (§ 115)
+  changed:
+  - added (c)(7)
+  - redesignated (c)(7) as (8)
+104-186:
+  name: "House of Representatives Administrative Reform Technical Corrections Act (§ 215(13))"
+105-274:
+  name: "District of Columbia Courts and Justice Technical Corrections Act of 1998 (§ 6(a))"
+  effective: "as if included in title XI of the Balanced Budget Act of 1997 (Aug. 5, 1997)"
+  changed:
+  - added (c)(9)
+106-168:
+  name: "Foster Care Independence Act of 1999, title II (Federal Reserve Board Retirement Portability Act, § 202(b))"
+  effective: Dec. 12, 1999
+  changed:
+  - rewrote (b)(2)(A)
+  - rewrote (d)
+  why:
+  - quote: "In most circumstances, this has the effect of causing former Board employees to receive a smaller annuity upon retirement than they would were they treated the same as employees of other federal agencies."
+    cite: H.R. Rep. No. 106-53, at 4 (1999)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-106hrpt53/pdf/CRPT-106hrpt53.pdf#page=4"
+    provision: (b)(2)(A), (d)
+    caveat: "Describes H.R. 807 (Federal Reserve Board Retirement Portability Act) as reported. It was enacted as title II of Pub. L. 106-168."
+109-435:
+  name: Postal Accountability and Enhancement Act (§ 604(b))
+  notes:
+  - Renamed the Postal Rate Commission throughout title 5.

@@ -1,0 +1,14 @@
+# Notes for 5 U.S.C. § 8476 (Administrative provisions (subchapter VII)).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+99-335:
+  name: Federal Employees' Retirement System Act of 1986 (§ 101(a))
+  effective: Jan. 1, 1987
+101-509:
+  name: "Federal Employees Pay Comparability Act of 1990 (§ 101(b)(9)(K))"
+  effective: "a date set by the President, 90 to 180 days after Nov. 5, 1990"
+  notes:
+  - "Conforming change: the Act abolished grades GS-16 through GS-18, so Board members' daily pay was tied to Executive Schedule level IV instead."

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FERSA legislative history</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a reference tool for people who read statutes
+   IDEA a printed U.S. Code page with slip-law margin notes
+   PICTURE the redline itself, under a strip of the section's versions
+   COLOUR white page, black ink, federal blue; green underline inserted, red strike deleted
+   TYPE Source Serif 4 for statute text, Public Sans for the rest
+   LAYOUT title, version strip, then text with margin notes at right (stacks under 900px) */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#14171a,#e9ecef);--mut:light-dark(#596069,#a3abb4);--rule:light-dark(#d9dde2,#2f353c);--panel:light-dark(#f4f6f8,#1a1e23);--acc:light-dark(#1d4e89,#7fb0ec);--ins:light-dark(#0a6b34,#5fd08e);--insbg:light-dark(#e3f4e9,#123322);--del:light-dark(#b3172b,#ff8a96);--delbg:light-dark(#fbe6e8,#3a1519);--warn:light-dark(#8a5a00,#f0c060);--warnbg:light-dark(#fff4d9,#33290f)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,36px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font:700 clamp(28px,4vw,40px)/1.08 "Public Sans",sans-serif;letter-spacing:-.02em;margin:0 0 4px}
+.sub{color:var(--mut);margin:0 0 18px}
+.top{display:flex;gap:16px;align-items:end;justify-content:space-between;flex-wrap:wrap;margin-bottom:6px}
+.secpick{min-width:min(100%,280px)}
+.strip{display:flex;gap:6px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x proximity}
+.chip{flex:none;scroll-snap-align:start;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:6px;padding:6px 10px;font:600 13px/1.25 "Public Sans",sans-serif;cursor:pointer;text-align:left;min-height:44px}
+.chip small{display:block;font-weight:400;color:var(--mut)}
+.chip[aria-pressed=true]{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.chip[aria-pressed=true] small{color:var(--bg)}
+.ctl{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto;gap:10px;align-items:end;margin:6px 0 14px}
+label{font-size:14px;color:var(--mut);display:block}
+select{width:100%;font:16px "Public Sans",sans-serif;padding:9px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);min-height:44px}
+button.sw{min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:6px;background:var(--panel);color:var(--ink);font:600 14px "Public Sans",sans-serif;cursor:pointer}
+.only{display:flex;gap:6px;align-items:center;min-height:44px;color:var(--ink);font-size:14px;white-space:nowrap}
+.only input{width:18px;height:18px}
+button:focus-visible,select:focus-visible,.chip:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.page{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start}
+.code{font:17px/1.6 "Source Serif 4",Georgia,serif;border-top:2px solid var(--ink);padding:14px 0 0}
+.code p{margin:0 0 7px}
+.code p.h{font-weight:600;margin-bottom:12px}
+.code .gap{color:var(--mut);font:13px "Public Sans",sans-serif;margin:4px 0 10px}
+ins{color:var(--ins);background:var(--insbg);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
+del{color:var(--del);background:var(--delbg);text-decoration:line-through}
+del+ins{margin-left:.25em}
+.side{position:sticky;top:12px;display:grid;gap:12px}
+.card{border-top:2px solid var(--acc);padding:10px 0 0;font-size:14px}
+.card h3{margin:0 0 2px;font:700 16px/1.3 "Public Sans",sans-serif}
+.card p{margin:0 0 6px}
+.mut{color:var(--mut)}
+.why{margin:8px 0 4px}
+.why h4{margin:6px 0 4px;font:700 13px/1.3 "Public Sans",sans-serif;color:var(--acc)}
+.why blockquote{margin:0 0 4px;padding:2px 0 2px 10px;border-left:3px solid var(--acc);font:15px/1.5 "Source Serif 4",Georgia,serif}
+.why .ci{margin:0 0 8px;font-size:13px;color:var(--mut)}
+.why .ci a{color:var(--acc)}
+.why .cv{font-size:13px;margin:0 0 8px}
+.why .sug{margin-top:6px}.why .sug a{color:var(--mut)}
+.flag{background:var(--warnbg);color:var(--ink);border-left:3px solid var(--warn);padding:6px 8px;margin:6px 0}
+[hidden]{display:none!important}
+@media(max-width:900px){.page{grid-template-columns:minmax(0,1fr)}.side{position:static;order:-1}}
+@media(max-width:600px){.ctl{grid-template-columns:minmax(0,1fr)}.code{font-size:16px}}
+.chip.bill{border-style:dashed}.card.bill{border-style:dashed}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 48px;align-items:center;margin:0 0 36px;padding:12px 0 30px;border-bottom:2px solid var(--ink)}
+.hh{font:700 clamp(30px,4vw,46px)/1.06 "Public Sans",sans-serif;letter-spacing:-.02em;margin:6px 0 0}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.lede{font:18px/1.55 "Source Serif 4",Georgia,serif;max-width:62ch;margin:0}
+.fig{position:relative;min-height:330px;margin:0 0 6px}@media(max-width:640px){.fig{min-height:380px}}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig svg text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;font:13px "Public Sans",sans-serif;fill:var(--ink)}
+.fig svg .lane{font-weight:700;font-size:14px}.fig svg .sm{fill:var(--mut);font-size:13px}
+.fig svg .lw{cursor:pointer}.fig svg .lw:hover circle,.fig svg .lw:focus circle{stroke:var(--ink);stroke-width:2px}
+.figcap{color:var(--mut);font-size:14px;margin:0 0 30px}
+.h2{font:700 24px/1.2 "Public Sans",sans-serif;letter-spacing:-.01em;margin:0 0 4px}
+.hmap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:8px 40px;margin:12px 0 30px}
+.grp h3{font:700 17px/1.3 "Public Sans",sans-serif;margin:16px 0 0}.grp .gd{color:var(--mut);font-size:14px;margin:0 0 6px}
+.tile{display:grid;grid-template-columns:minmax(0,1fr) minmax(90px,38%);gap:14px;align-items:center;padding:9px 0;border-top:1px solid var(--rule);color:var(--ink);text-decoration:none}
+.tile:hover .tn{color:var(--acc);text-decoration:underline}
+.tn{font:600 16px/1.3 "Public Sans",sans-serif}.tn small{display:block;font-weight:400;color:var(--mut);font-size:13px}
+.ms{position:relative;height:16px;border-bottom:1px solid var(--rule)}.ms b{position:absolute;top:0;bottom:0;border-left:1px dotted var(--rule)}
+.ax{display:grid;grid-template-columns:minmax(0,1fr) minmax(90px,38%);gap:14px;padding:2px 0 4px}.ax .sc{position:relative;height:18px}.ax .sc span{position:absolute;transform:translateX(-50%);font-size:13px;color:var(--mut);white-space:nowrap}
+.ax .k{font-size:13px;color:var(--mut);align-self:end}
+@media(max-width:600px){.tile,.ax{grid-template-columns:minmax(0,1fr) 44%}.ax .sc span.odd{display:none}}.ms i{position:absolute;bottom:-4px;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:var(--acc)}.ms i.o{background:var(--ink)}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin:0 0 10px}
+.ways a{display:block;padding:14px 16px;border:1px solid var(--rule);border-radius:8px;color:var(--ink);text-decoration:none;background:var(--panel)}
+.ways a b{display:block;font-size:16px;color:var(--acc)}.ways a span{font-size:14px;color:var(--mut)}
+.tl{position:relative;margin:4px 0 2px;user-select:none}
+.tl .base{position:absolute;left:0;right:0;height:1px;background:var(--rule)}
+.tl .seg{position:absolute;top:0;font-size:13px;color:var(--mut)}
+.tl .tick{position:absolute;font-size:13px;color:var(--mut);transform:translateX(-50%);white-space:nowrap}
+.tl .div{position:absolute;width:0;border-left:1px dashed var(--rule)}
+.dot{position:absolute;width:14px;height:14px;margin-left:-7px;border-radius:50%;border:2px solid var(--acc);background:var(--acc);padding:0;cursor:pointer}
+.dot.bill{background:var(--bg);border-style:dashed}.dot.o{background:var(--ink);border-color:var(--ink)}
+.dot[aria-pressed=true]{width:20px;height:20px;margin-left:-10px;margin-top:-3px;box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--acc)}
+.dot:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.cap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0 14px;border-bottom:1px solid var(--rule);margin-bottom:12px}
+.cap h2{margin:0;font:700 22px/1.2 "Public Sans",sans-serif;letter-spacing:-.01em}.cap p{margin:2px 0 0;color:var(--mut);font-size:14px}
+.cap .nv{display:flex;gap:6px}.cap .nv button{min-height:44px;min-width:44px;border:1px solid var(--rule);border-radius:6px;background:var(--panel);color:var(--ink);font:600 14px "Public Sans",sans-serif;cursor:pointer;padding:0 12px}
+.cap .nv button:disabled{opacity:.4;cursor:default}
+details.adv{margin:0 0 12px}details.adv summary{cursor:pointer;color:var(--acc);font-weight:600;font-size:14px;min-height:32px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--mut);margin:0 0 4px}.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px;background:var(--acc)}.legend i.o{background:var(--ink)}.legend i.b{background:var(--bg);border:2px dashed var(--acc);width:12px;height:12px}
+.nav{display:flex;gap:4px;margin:0 0 14px;border-bottom:1px solid var(--rule)}
+.nav a{padding:10px 14px;color:var(--ink);text-decoration:none;font:600 14px "Public Sans",sans-serif;border-bottom:3px solid transparent;min-height:44px;display:flex;align-items:center}
+.nav a[aria-current=page]{border-bottom-color:var(--acc);color:var(--acc)}
+.list{display:grid;gap:0}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:12px 0;border-top:1px solid var(--rule)}
+.row h3{margin:0 0 2px;font:700 16px/1.3 "Public Sans",sans-serif}
+.row p{margin:0 0 4px;font-size:14px}
+.row .d{color:var(--mut);font-size:14px}
+.row a{color:var(--acc)}
+.secs{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:14px}
+.q{width:100%;font:17px "Public Sans",sans-serif;padding:10px 12px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);color:var(--ink);min-height:44px;margin:0 0 12px}
+mark{background:var(--warnbg);color:var(--ink)}
+.hit{font:15px/1.5 "Source Serif 4",Georgia,serif;margin:2px 0}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr);gap:2px}}
+
+/* SKIN home: statute book (warm paper, serif heads, teal ink); other views: Capitol blue band */
+:root{--bg:light-dark(#fbfaf6,#141310);--ink:light-dark(#1b1a17,#ecebe6);--mut:light-dark(#66625a,#aaa59a);--rule:light-dark(#dedad0,#34312b);--panel:light-dark(#f2efe6,#1e1c18);--acc:light-dark(#1f4e5f,#8cc3d1);--bandc:transparent;--bandt:var(--ink)}
+body:not([data-view=h]){--bg:light-dark(#ffffff,#10141a);--ink:light-dark(#121a26,#e6ebf2);--mut:light-dark(#57606e,#a2acba);--rule:light-dark(#dde2ea,#2b3340);--panel:light-dark(#f1f4f8,#171d26);--acc:light-dark(#1a5fa8,#7fb4ec);--bandc:light-dark(#14243b,#0b1422);--bandt:#f5f7fb}
+h1,.hh,.h2,.grp h3,.cap h2,.card h3,.row h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;letter-spacing:-.01em}
+.hh{font-size:clamp(34px,4.4vw,52px)}
+body[data-view=h] .card{border-top:0;border-left:2px solid var(--acc);padding:2px 0 2px 12px}
+body:not([data-view=h]) main.band{padding-top:0}
+body:not([data-view=h]) .nav{background:var(--bandc);box-shadow:0 0 0 100vmax var(--bandc);clip-path:inset(0 -100vmax);margin:0;padding-top:14px;border-bottom:1px solid color-mix(in srgb,var(--bandt) 22%,transparent)}
+body:not([data-view=h]) .nav a{color:color-mix(in srgb,var(--bandt) 80%,transparent)}
+body:not([data-view=h]) .nav a[aria-current=page]{color:var(--bandt);border-bottom-color:var(--bandt)}
+body:not([data-view=h]) .top{background:var(--bandc);box-shadow:0 0 0 100vmax var(--bandc);clip-path:inset(0 -100vmax);color:var(--bandt);padding:22px 0 26px;margin:0 0 18px;align-items:end}
+body:not([data-view=h]) .top .sub,body:not([data-view=h]) .top label{color:color-mix(in srgb,var(--bandt) 72%,transparent)}
+body:not([data-view=h]) .top h1{color:var(--bandt)}
+body:not([data-view=h]) .top select{border-color:transparent}
+body{transition:background-color .15s}
+
+</style>
+</head>
+<body>
+<main class="band"><div class="wrap">
+<nav class="nav" aria-label="Views"><a href="#home" id="nH">Home</a><a href="#s8432" id="nS">By section</a><a href="#laws" id="nL">By law</a><a href="#search" id="nQ">Search</a></nav>
+<div id="vHome" hidden>
+<div class="hero"><h1 class="hh">FERSA legislative history, 1985 to today</h1>
+<p class="lede">Every section of the retirement and Thrift Savings Plan law tracked here, from the 1985 bills through each later amendment. Choose a section to read its text one law at a time: added words are <ins>underlined in green</ins>, removed words <del>struck through in red</del>, with Congress's own explanation beside each change where one exists.</p></div>
+<h2 class="h2">Choose a section</h2>
+<p class="mut" style="margin:0">Each dot on a section’s strip is a year its text changed; the black dot is the 1986 Act. Point at a dot to see the law.</p>
+<div class="hmap" id="hmap"></div>
+<div class="ways"><a href="#laws"><b>Browse by law</b><span>Every amending law, oldest first, with the sections it touched</span></a><a href="#search"><b>Search the text</b><span>Find a word or phrase in any version of any section</span></a><a href="#s8432-0"><b>Start with the 1985 bills</b><span>Follow the Thrift Savings Plan contributions section from the first Senate bill</span></a></div>
+</div>
+<div id="vSec">
+<div class="top"><div><h1 id="ttl"></h1>
+<p class="sub">5 U.S.C. chapter 84 · as enacted in 1986 and as amended by each later law</p></div><div class="secpick"><label for="sec">Section</label><select id="sec"></select></div></div>
+<div class="legend"><span><i class="b"></i>1985–86 bill versions</span><span><i class="o"></i>As enacted in 1986</span><span><i></i>Later amending law</span></div>
+<div class="tl" id="tl" role="group" aria-label="Versions of this section"></div>
+<div class="cap" id="cap"></div>
+<details class="adv"><summary>Compare any two versions</summary>
+<div class="ctl">
+<div><label for="from">Compare</label><select id="from"></select></div>
+<button class="sw" id="swap" type="button" aria-label="Swap">⇄</button>
+<div><label for="to">with</label><select id="to"></select></div>
+<label class="only"><input type="checkbox" id="only" checked> Changes only</label>
+</div>
+</details>
+<div class="page">
+<article class="code" id="out" aria-live="polite"></article>
+<aside class="side" id="side"></aside>
+</div>
+</div>
+<div id="vLaws" hidden><div class="top"><div><h1>Laws</h1><p class="sub">Every law that changed a tracked section, oldest first. Pick a section to see that change as a redline.</p></div></div><div class="list" id="lawlist"></div></div>
+<div id="vSearch" hidden><div class="top"><div><h1>Search</h1><p class="sub">Searches the text of every version of every tracked section, plus law names.</p></div></div><label for="q">Words or phrase</label><input class="q" id="q" type="search" autocomplete="off"><div class="list" id="res"></div></div>
+</div></main>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);const REPO='__REPO__'.startsWith('__')?'':'__REPO__';
+const S=D.sections;let P,V,SEC;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fd=d=>{const [y,m,dd]=d.split('-');return ['Jan.','Feb.','Mar.','Apr.','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'][+m-1]+' '+(+dd)+', '+y};
+const orig=v=>!!v.orig;
+const POP={'99-335':'FERS Act','99-556':'1986 technical corrections','100-238':'1988 technical corrections','101-335':'TSP Technical Amendments Act','103-226':'Workforce Restructuring Act','104-208':'TSP Act of 1996','106-65':'Uniformed services join the TSP','106-554':'Contribution limits rise','108-469':'TSP Open Elections Act','111-31':'TSP Enhancement Act','113-255':'Smart Savings Act','114-92':'Blended retirement system','115-84':'TSP Modernization Act'};
+const MS=['99-335','101-335','103-226','104-208','106-554','108-469','111-31','113-255','114-92','115-84'];
+const Y0=1986,Y1=2027,yr=d=>{const [y,m,dd]=d.split('-');return +y+(+m-1)/12+(+dd-1)/365};
+const bill=v=>v.kind==='bill';
+const nm=v=>bill(v)?v.label:orig(v)?'As enacted, 1986':(v.i===V.findIndex(x=>!bill(x))?'Added by Pub. L. ':'Pub. L. ')+v.law;
+function lcs(a,b){const n=a.length,m=b.length,w=m+1,dp=new Uint16Array((n+1)*w);
+ for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)dp[i*w+j]=a[i]===b[j]?dp[(i+1)*w+j+1]+1:Math.max(dp[(i+1)*w+j],dp[i*w+j+1]);
+ const o=[];let i=0,j=0;while(i<n&&j<m){if(a[i]===b[j]){o.push(['=',i,j]);i++;j++}else if(dp[(i+1)*w+j]>=dp[i*w+j+1]){o.push(['-',i]);i++}else{o.push(['+',-1,j]);j++}}
+ while(i<n)o.push(['-',i++]);while(j<m)o.push(['+',-1,j++]);return o}
+function wd(x,y){const a=x.match(/\s+|\S+/g)||[],b=y.match(/\s+|\S+/g)||[];let h='';
+ for(const [o,i,j] of lcs(a,b))h+=o==='='?esc(a[i]):o==='-'?(a[i].trim()?`<del>${esc(a[i])}</del>`:esc(a[i])):`<ins>${esc(b[j])}</ins>`;
+ return h.replace(/<\/del>(\s*)<del>/g,'$1').replace(/<\/ins>(\s*)<ins>/g,'$1').replace(/<ins>(\s+)<\/ins>/g,'$1')}
+const sim=(x,y)=>{const a=new Set(x.split(' ')),b=y.split(' ');let c=0;for(const w of b)if(a.has(w))c++;return c/Math.max(a.size,b.length,1)};
+const cell=s=>s.startsWith('[table] ')?s.slice(8).replace(' | ','   '):s;
+function render(){
+ const A=V[+$('from').value],B=V[+$('to').value],only=$('only').checked;
+ const ka=A.lines.map(i=>P[i]),kb=B.lines.map(i=>P[i]);const ops=lcs(ka,kb),rows=[];
+ for(let k=0;k<ops.length;){if(ops[k][0]==='='){rows.push({t:'=',i:ops[k][1],j:ops[k][2]});k++;continue}
+  const dl=[],il=[];while(k<ops.length&&ops[k][0]!=='='){ops[k][0]==='-'?dl.push(ops[k][1]):il.push(ops[k][2]);k++}
+  let di=0;for(const j of il){let best=-1,bs=.35;for(let q=di;q<dl.length;q++){const s=sim(ka[dl[q]],kb[j]);if(s>bs){bs=s;best=q}}
+   if(best>=0){for(let q=di;q<best;q++)rows.push({t:'-',i:dl[q]});rows.push({t:'~',i:dl[best],j});di=best+1}else rows.push({t:'+',j})}
+  for(let q=di;q<dl.length;q++)rows.push({t:'-',i:dl[q]})}
+ const show=rows.map((r,n)=>!only||A===B||n===0||rows.slice(Math.max(0,n-1),n+2).some(x=>x.t!=='='));
+ let h='',skip=0;const gap=()=>{if(skip)h+=`<div class="gap">… ${skip} unchanged ${skip>1?'paragraphs':'paragraph'}</div>`;skip=0};
+ rows.forEach((r,n)=>{if(!show[n]){skip++;return}gap();
+  const dep=r.j!=null&&r.j>=0?B.depth[r.j]:A.depth[r.i],st=`style="padding-left:${dep*1.4}em"`,c=n===0?'class="h"':'';
+  h+=r.t==='='?`<p ${c} ${st}>${esc(cell(kb[r.j]))}</p>`:r.t==='~'?`<p ${c} ${st}>${wd(cell(ka[r.i]),cell(kb[r.j]))}</p>`:r.t==='+'?`<p ${c} ${st}><ins>${esc(cell(kb[r.j]))}</ins></p>`:`<p ${c} ${st}><del>${esc(cell(ka[r.i]))}</del></p>`});
+ gap();$('out').innerHTML=h;
+ const lo=Math.min(A.i,B.i),hi=Math.max(A.i,B.i);
+ const laws=A===B?[B]:V.slice(lo+1,hi+1).reverse();
+ $('side').innerHTML=laws.map(v=>bill(v)?billCard(v):`<div class="card"><h3>${esc(nm(v))}</h3>${v.name?`<p>${esc(v.name)}</p>`:''}<p class="mut">${orig(v)?'Enacted June 6, 1986 · effective':'Enacted'} ${orig(v)?'Jan. 1, 1987':fd(v.date)}${v.cite?' · '+esc(v.cite):''}</p>${v.eff?`<p>Effective ${esc(v.eff)}</p>`:''}${v.changed&&v.changed.length?`<p>Changed ${esc(v.changed.join(', '))}</p>`:''}${(v.notes||[]).map(x=>`<p class="mut">${esc(x)}</p>`).join('')}${(v.flags||[]).map(x=>`<p class="flag">${esc(x)}</p>`).join('')}${whyH(v)}${supH(v)}</div>`).join('');
+ document.querySelectorAll('#tl .dot').forEach(c=>c.setAttribute('aria-pressed',String(+c.dataset.i===B.i)));caption(A,B)}
+function title(v){if(bill(v))return v.label;if(orig(v))return 'As enacted: Federal Employees\' Retirement System Act of 1986';return POP[v.law]||v.name||'Pub. L. '+v.law}
+function caption(A,B){const ch=(B.changed||[]).length?' · changed '+B.changed.join(', '):'';
+ const meta=bill(B)?fd(B.date)+(B.bill_secs&&B.bill_secs.length?' · bill '+(B.bill_secs.length>1?'§§ ':'§ ')+B.bill_secs.join(', '):''):orig(B)?'Pub. L. 99-335 · June 6, 1986 · effective Jan. 1, 1987':'Pub. L. '+B.law+' · '+fd(B.date)+ch;
+ const vs=A.i===B.i?'Showing this version alone':A.i===B.i-1?'Compared with the version before it':'Compared with: '+title(A);
+ $('cap').innerHTML=`<div><h2>${esc(title(B))}</h2><p>${esc(meta)}</p><p>${esc(vs)}</p></div><div class="nv"><button type="button" id="pv" aria-label="Earlier version" ${B.i?'':'disabled'}>←</button><button type="button" id="nx" aria-label="Later version" ${B.i<V.length-1?'':'disabled'}>→</button></div>`;
+ $('pv').onclick=()=>pick(B.i-1);$('nx').onclick=()=>pick(B.i+1)}
+function pick(i){if(i<0||i>=V.length)return;$('to').value=i;$('from').value=Math.max(0,i-1);render()}
+function drawTL(){const el=$('tl');if(!el||!V)return;const W=el.clientWidth||700,nb=V.filter(bill).length;
+ const bw=nb?Math.max(110,Math.min(220,W*.2)):0,gap=nb?18:0,x0=bw+gap,x1=W-10,lx=y=>x0+(y-Y0)/(Y1-Y0)*(x1-x0);
+ const pts=V.map(v=>({v,x:bill(v)?(nb>1?10+(bw-20)*V.filter(bill).indexOf(v)/(nb-1):bw/2):lx(yr(v.date))}));
+ const last=[];pts.forEach(p=>{let l=0;while(last[l]!=null&&p.x-last[l]<17)l++;p.l=l;last[l]=p.x});
+ const L=Math.max(1,last.length),top=22,base=top+L*18+6,step=W<560?10:5;let h=`<div class="base" style="top:${base}px"></div>`;
+ if(nb)h+=`<div class="seg" style="left:0">1985–86 bills</div><div class="div" style="left:${bw+gap/2}px;top:0;height:${base+22}px"></div>`;
+ h+=`<div class="seg" style="left:${x0}px">Law as amended</div>`;
+ for(let y=1990;y<Y1;y+=step)h+=`<div class="tick" style="left:${lx(y)}px;top:${base+4}px">${y}</div>`;
+ h+=pts.map(p=>`<button class="dot${bill(p.v)?' bill':orig(p.v)?' o':''}" type="button" data-i="${p.v.i}" style="left:${p.x}px;top:${base-11-p.l*18}px" title="${esc(title(p.v)+' · '+fd(p.v.date))}" aria-label="${esc(title(p.v)+', '+fd(p.v.date))}"></button>`).join('');
+ el.style.height=(base+26)+'px';el.innerHTML=h;
+ const B=V[+$('to').value];if(B)el.querySelectorAll('.dot').forEach(c=>c.setAttribute('aria-pressed',String(+c.dataset.i===B.i)))}
+const tlRO=new ResizeObserver(()=>drawTL());
+function billCard(v){return `<div class="card bill"><h3>${esc(v.label)}</h3><p class="mut">${esc(fd(v.date))}${v.bill_secs&&v.bill_secs.length?' · bill '+(v.bill_secs.length>1?'§§ ':'§ ')+esc(v.bill_secs.join(', ')):''}</p>${(v.notes||[]).map(x=>`<p class="mut">${esc(x)}</p>`).join('')}${v.href?`<p class="ci"><a href="${esc(v.href)}">Bill as printed (PDF scan)</a></p>`:v.src?`<p class="ci">Source file: ${esc(v.src)}</p>`:''}${(v.why||[]).length?whyH(v):''}</div>`}
+function supH(v){const s=v.support||[];return s.length?`<div class="why"><h4>Supporting material</h4>${s.map(x=>`<p class="ci">${x.href?`<a href="${esc(x.href)}">${esc(x.label)}</a>`:esc(x.label)+' (not online)'}</p>`).join('')}</div>`:''}
+function whyH(v){if(orig(v)&&!(v.why||[]).length)return '';
+ if((v.why||[]).length)return `<div class="why"><h4>Why</h4>${v.why.map(w=>`${w.prov?`<p class="ci" style="margin:4px 0 2px">On ${esc(w.prov)}</p>`:''}<blockquote>“${esc(w.q)}”</blockquote><p class="ci">${(w.url||w.href)?`<a href="${esc(w.url||w.href)}">${esc(w.cite)}</a>`:esc(w.cite)}${w.file?` · source file: ${esc(w.file)}`:''}</p>${w.caveat?`<p class="cv flag">${esc(w.caveat)}</p>`:''}`).join('')}${sugH(v)}</div>`;
+ return `<div class="why"><h4>Why</h4><p class="ci">${v.whyNone?esc(v.whyNone):'No explanation located yet.'}</p>${sugH(v)}</div>`}
+function sugH(v){if(!REPO)return '';const law=bill(v)?v.label:orig(v)?'Pub. L. 99-335 (as enacted)':'Pub. L. '+v.law;
+ const u=`https://github.com/${REPO}/issues/new?template=explanation.yml&title=${encodeURIComponent('Explanation: § '+SEC.num+', '+law)}&section=${encodeURIComponent(SEC.num)}&law=${encodeURIComponent(law)}`;
+ return `<p class="ci sug"><a href="${esc(u)}" target="_blank" rel="noopener">Suggest ${(v.why||[]).length?'another':'an'} explanation</a></p>`}
+$('sec').innerHTML=S.map(x=>`<option value="${esc(x.num)}">§ ${esc(x.num)}. ${esc(x.heading)}</option>`).join('');
+function load(num){SEC=S.find(x=>x.num===num)||S[0];P=SEC.pool;V=SEC.versions;$('sec').value=SEC.num;
+ $('ttl').textContent=`5 U.S.C. § ${SEC.num}. ${SEC.heading}`;document.title=`§ ${SEC.num} · FERSA legislative history`;
+ const opts=V.map(v=>`<option value="${v.i}">${esc(nm(v))}${orig(v)?'':' ('+v.date.slice(0,4)+')'}</option>`).join('');
+ $('from').innerHTML=opts;$('to').innerHTML=opts;
+ $('from').value=Math.max(0,V.length-2);$('to').value=V.length-1;drawTL();render()}
+$('tl').addEventListener('click',e=>{const c=e.target.closest('.dot');if(c)pick(+c.dataset.i)});tlRO.observe($('tl'));
+['from','to','only'].forEach(id=>$(id).addEventListener('change',render));
+$('swap').addEventListener('click',()=>{const f=$('from').value;$('from').value=$('to').value;$('to').value=f;render()});
+$('sec').addEventListener('change',()=>{location.hash='s'+$('sec').value});
+const LAWS=(()=>{const m=new Map();for(const x of S)for(const v of x.versions){if(v.kind==='bill')continue;
+ let e=m.get(v.law);if(!e){e={law:v.law,date:v.date,name:'',cite:v.cite||'',secs:[]};m.set(v.law,e)}
+ const nn=(v.name||'').replace(/\s*\((§|§§|div\.|title|H\.R\.|Thrift Savings Plan Act|Reserve Officer|div\. B)[^()]*(\([^()]*\)[^()]*)*\)\s*$/,'').replace(/,\s*title [IVX]+\s*$/,'');if(nn&&(!e.name||nn.length<e.name.length))e.name=nn;if(v.date<e.date)e.date=v.date;
+ const first=x.versions.findIndex(y=>y.kind!=='bill')===v.i;e.secs.push({num:x.num,heading:x.heading,i:v.i,added:first&&!v.orig,orig:!!v.orig})}
+ return [...m.values()].sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:a.law.localeCompare(b.law,undefined,{numeric:true}))})();
+function showLaws(){$('lawlist').innerHTML=LAWS.map(e=>`<div class="row" id="law-${esc(e.law)}"><div><h3>Pub. L. ${esc(e.law)}</h3><div class="d">${esc(fd(e.date))}</div></div><div>${e.name?`<p>${esc(e.name)}</p>`:''}<div class="secs">${e.secs.map(s=>`<a href="#s${esc(s.num)}-${s.i}">§ ${esc(s.num)}${s.orig?' (enacted)':s.added?' (added)':''}</a>`).join('')}</div></div></div>`).join('')}
+const GR=[{t:'CSRS employees in the TSP',d:'§ 8351 (chapter 83)',f:n=>n==='8351'},{t:'FERS basics',d:'Subchapter I · definitions and coverage',f:n=>n>='8401'&&n<'8403'},{t:'Thrift Savings Plan',d:'Subchapter III · contributions, benefits, investments',f:n=>n>='8431'&&n<'8450'},{t:'Thrift Board and fiduciaries',d:'Subchapter VII · the Board, the Executive Director, fiduciary duties',f:n=>n>='8471'}];
+const gOf=n=>GR.findIndex(g=>g.f(n));
+const pc=y=>Math.max(0,Math.min(100,(y-Y0)/(Y1-Y0)*100));
+const GRID=[1990,2000,2010,2020];
+const axis=()=>`<div class="ax" aria-hidden="true"><span class="k">Year changed</span><span class="sc">${GRID.map((y,i)=>`<span class="${i%2?'odd':''}" style="left:${pc(y)}%">${y}</span>`).join('')}</span></div>`;
+function showHome(){
+ $('hmap').innerHTML=GR.map(g=>`<div class="grp"><h3>${esc(g.t)}</h3><p class="gd">${esc(g.d)}</p>${axis()}${S.filter(x=>g.f(x.num)).map(x=>{const vs=x.versions.filter(v=>!bill(v));
+  return `<a class="tile" href="#s${esc(x.num)}"><span class="tn">${esc(x.heading)}<small>§ ${esc(x.num)} · ${vs.length>1?(vs.length-1)+' change'+(vs.length>2?'s':''):'never amended'}</small></span><span class="ms" role="img" aria-label="${esc('Changed in '+[...new Set(vs.map(v=>v.date.slice(0,4)))].join(', '))}">${GRID.map(y=>`<b style="left:${pc(y)}%"></b>`).join('')}${vs.map(v=>`<i class="${orig(v)?'o':''}" style="left:${pc(yr(v.date))}%" title="${esc((orig(v)?'Enacted':POP[v.law]||'Pub. L. '+v.law)+', '+v.date.slice(0,4))}"></i>`).join('')}</span></a>`}).join('')}</div>`).join('');
+}
+
+let qT;function search(){const q=$('q').value.trim().toLowerCase();if(q.length<3){$('res').innerHTML=q?'<p class="mut">Type at least 3 letters.</p>':'';return}
+ const re=new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi');const out=[];
+ for(const x of S){let last=-1,lines=[];for(const v of x.versions){const hit=v.lines.filter(k=>x.pool[k].toLowerCase().includes(q));if(hit.length){last=v.i;lines=hit}}
+  const lawHit=x.versions.filter(v=>(v.name||'').toLowerCase().includes(q)||('pub. l. '+v.law).includes(q));
+  if(last<0&&!lawHit.length&&!(x.heading.toLowerCase().includes(q)))continue;
+  const vv=x.versions[last>=0?last:x.versions.length-1];
+  out.push(`<div class="row"><div><h3><a href="#s${esc(x.num)}-${vv.i}">§ ${esc(x.num)}</a></h3><div class="d">${esc(x.heading)}</div></div><div>${last>=0?`<p class="d">Latest version with a match: ${esc(vv.kind==='bill'?vv.label:vv.orig?'As enacted, 1986':'Pub. L. '+vv.law)}</p>`+lines.slice(0,3).map(k=>`<p class="hit">${esc(x.pool[k].length>320?x.pool[k].slice(0,320)+'…':x.pool[k]).replace(re,m=>'<mark>'+m+'</mark>')}</p>`).join(''):''}${lawHit.length?`<p class="d">Laws: ${lawHit.map(v=>`<a href="#s${esc(x.num)}-${v.i}">${esc(v.kind==='bill'?v.label:'Pub. L. '+v.law)}</a>`).join(', ')}</p>`:''}</div></div>`)}
+ $('res').innerHTML=out.length?`<p class="mut">${out.length} section${out.length>1?'s':''}</p>`+out.join(''):'<p class="mut">No matches.</p>'}
+$('q').addEventListener('input',()=>{clearTimeout(qT);qT=setTimeout(search,150)});
+function view(w){document.body.dataset.view=w;$('vHome').hidden=w!=='h';$('vSec').hidden=w!=='s';$('vLaws').hidden=w!=='l';$('vSearch').hidden=w!=='q';
+ [['nH','h'],['nS','s'],['nL','l'],['nQ','q']].forEach(([id,k])=>{if(k===w)$(id).setAttribute('aria-current','page');else $(id).removeAttribute('aria-current')})}
+const fromHash=()=>{const h=location.hash;
+ if(!h||h==='#home'){view('h');showHome();document.title='FERSA legislative history';return}
+ if(h==='#laws'||h.startsWith('#law-')){view('l');showLaws();document.title='Laws · FERSA legislative history';const el=h.startsWith('#law-')&&document.getElementById(h.slice(1));if(el)el.scrollIntoView();return}
+ if(h==='#search'){view('q');document.title='Search · FERSA legislative history';$('q').focus();return}
+ view('s');const m=h.match(/^#s(\w+?)(?:-(\d+))?$/);load(m?m[1]:S[0].num);$('nS').href='#s'+SEC.num;
+ if(m&&m[2]!=null&&V[+m[2]]){const i=+m[2];$('to').value=i;$('from').value=Math.max(0,i-1);render()}};
+addEventListener('hashchange',fromHash);fromHash();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+# Notes for 5 U.S.C. § 8440e (Members of the uniformed services).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+106-65:
+  name: "National Defense Authorization Act for Fiscal Year 2000 (§ 661)"
+  effective: "180 days after Oct. 30, 2000 (as amended by Pub. L. 106-398), unless postponed by the Secretary of Defense"
+  notes:
+  - "As first enacted, the section took effect only if Congress passed offsetting legislation. Pub. L. 106-398 removed that condition and set the date."
+  why:
+  - quote: "would encourage personal savings and enhance the retirement income for service members, who currently do not have access to a 401k savings plan."
+    cite: S. Rep. No. 106-50, at 323–24 (1999)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-106srpt50/pdf/CRPT-106srpt50.pdf#page=341"
+    caveat: "Explains § 652 of S. 1059 as reported; the conference agreement enacted it as § 661 of Pub. L. 106-65."
+106-398:
+  name: "Floyd D. Spence National Defense Authorization Act for Fiscal Year 2001 (§ 661)"
+  effective: Oct. 30, 2000
+  why:
+  - quote: "would eliminate the requirement for the President to identify the mandatory spending offsets"
+    cite: "H.R. Conf. Rep. No. 106-945, at 808 (2000) (describing the Senate amendment)"
+    link: "https://www.govinfo.gov/content/pkg/CRPT-106hrpt945/pdf/CRPT-106hrpt945.pdf#page=838"
+    provision: (b)(2)(B)(i)
+    caveat: "The change here is conforming: it points (b)(2)(B)(i) to the rewritten effective-date section."
+106-554:
+  name: Consolidated Appropriations Act, 2001
+108-469:
+  name: Thrift Savings Plan Open Elections Act of 2004
+  why:
+  - quote: "This legislation will allow TSP participants to make or modify their salary contributions at any time. Currently, Federal employees and members of the uniformed services who participate in the TSP are only provided two biannual periods to begin, adjust or end their contributions."
+    cite: "150 Cong. Rec. H10034 (daily ed. Nov. 19, 2004) (statement of Rep. Tom Davis, chairman, Committee on Government Reform)"
+    link: "https://www.govinfo.gov/content/pkg/CREC-2004-11-19/pdf/CREC-2004-11-19-pt1-PgH10033.pdf"
+    provision: (b)(2)(A)
+114-92:
+  name: "National Defense Authorization Act for Fiscal Year 2016 (§ 632: modernized retirement system)"
+  effective: Jan. 1, 2018
+  changed:
+  - struck and replaced (a)(1), (2) with new (a)(1)–(4)
+  - rewrote (e)
+  notes:
+  - "The Code shows these changes from its 2017 edition, when they took effect."
+  why:
+  - quote: "limit service members who may opt-in to the new retirement system to those with less than 12 years of service."
+    cite: "H.R. Conf. Rep. No. 114-270, at 679 (2015) (joint explanatory statement)"
+    link: "https://www.govinfo.gov/content/pkg/CRPT-114hrpt270/pdf/CRPT-114hrpt270.pdf#page=711"
+    provision: (e)(1)(B)
+  - quote: "provide a maximum government contribution of 5 percent (with the first one percent being an automatic agency contribution)"
+    cite: Id. (describing the Senate amendment)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-114hrpt270/pdf/CRPT-114hrpt270.pdf#page=711"
+    provision: (e)(2), (3)
+  - quote: "The agreement includes the Senate provision with an amendment to provide government matching contributions in the TSP through 26 years of service."
+    cite: Id.
+    link: "https://www.govinfo.gov/content/pkg/CRPT-114hrpt270/pdf/CRPT-114hrpt270.pdf#page=711"
+    provision: (e)(3)
+    caveat: "This report explains H.R. 1735, which was vetoed. Pub. L. 114-92 (S. 1356) enacted the same § 632 text."

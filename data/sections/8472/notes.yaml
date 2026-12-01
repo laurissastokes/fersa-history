@@ -1,0 +1,22 @@
+# Notes for 5 U.S.C. § 8472 (Federal Retirement Thrift Investment Board).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+99-335:
+  name: Federal Employees' Retirement System Act of 1986 (§ 101(a))
+  effective: Jan. 1, 1987
+99-509:
+  name: Omnibus Budget Reconciliation Act of 1986 (§ 6001(e))
+  effective: Jan. 1, 1987
+113-255:
+  name: Smart Savings Act (§ 2(c))
+  effective: Sept. 5, 2015 (effective date of the implementing guidance)
+  notes:
+  - "Conforming change: § 8438(c)(2)(B), added by the same Act, now defines the investments the Board may direct."
+  why:
+  - quote: "would change the default investment fund for Thrift Savings Plan (TSP) participants from the G Fund to an age-appropriate asset allocation fund"
+    cite: H.R. Rep. No. 113-507, at 1–2 (2014)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-113hrpt507/pdf/CRPT-113hrpt507.pdf#page=1"
+    provision: (g)(2)

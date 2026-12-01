@@ -1,0 +1,303 @@
+[
+ {
+  "edition": "1994",
+  "expected_version": "103-226",
+  "best_match": "103-226",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1995",
+  "expected_version": "103-226",
+  "best_match": "103-226",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1996",
+  "expected_version": "104-208",
+  "best_match": "104-208",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1997",
+  "expected_version": "104-208",
+  "best_match": "104-208",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1998",
+  "expected_version": "104-208",
+  "best_match": "104-208",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1999",
+  "expected_version": "106-65",
+  "best_match": "106-168",
+  "best_ratio": 1.0,
+  "identical": false,
+  "credit_missing": [
+   "106-554"
+  ],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 1999 ed.",
+   "-(2)(A) An employee or Member may contribute to the Thrift Savings Fund in any pay period any amount not exceeding the maximum percentage of such employee's or Member's basic pay for such pay period allowable under subparagraph (B).",
+   "-(B) The maximum percentage allowable under this subparagraph shall be determined in accordance with the following table:",
+   "-[table] In the case of a pay period beginning in fiscal year: | The maximum percentage allowable is:",
+   "-[table] 2001 | 6",
+   "-[table] 2002 | 7",
+   "-[table] 2003 | 8",
+   "-[table] 2004 | 9",
+   "-[table] 2005 | 10",
+   "-[table] 2006 or thereafter | 100",
+   "+(2) An employee or Member may contribute to the Thrift Savings Fund in any pay period any amount not exceeding 5 percent of the amount of the employee's or Member's basic pay for such period.",
+   "-(A) any reference in such section to contributions under section 8432(a) shall be considered a reference to employee contributions under this section, except that the reference in section 8432b(b)(2)(B) to employee contributions under section 8432(a) shall be considered a reference to employee contributions under this subchapter and section 8440e;",
+   "+(A) any reference in such section to contributions under section 8432(a) shall be considered a reference to employee contributions under this section;"
+  ]
+ },
+ {
+  "edition": "2000",
+  "expected_version": "106-65",
+  "best_match": "106-554",
+  "best_ratio": 1.0,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-65",
+   "+++ U.S.C. 2000 ed.",
+   "-(A) any reference in such section to contributions under section 8432(a) shall be considered a reference to employee contributions under this section, except that the reference in section 8432b(b)(2)(B) to employee contributions under section 8432(a) shall be considered a reference to employee contributions under this subchapter and section 8440e;",
+   "+(A) any reference in such section to contributions under section 8432(a) shall be considered a reference to employee contributions under this section;"
+  ]
+ },
+ {
+  "edition": "2002",
+  "expected_version": "107-304",
+  "best_match": "107-304",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2003",
+  "expected_version": "108-177",
+  "best_match": "108-177",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2004",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2005",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2006",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2007",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2008",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2009",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2010",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2011",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2012",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2013",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2014",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2015",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2016",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2017",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2018",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2019",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2020",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2021",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2022",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2023",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2024",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2025",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ }
+]

@@ -1,0 +1,114 @@
+# Notes for 5 U.S.C. § 8432 (Contributions).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+99-335:
+  name: Federal Employees' Retirement System Act of 1986
+  why:
+  - quote: "The conferees believe the Thrift Savings Plan is a key element of the new retirement system. It encourages Federal employees to participate actively in their own retirement planning. The automatic 1 percent Government contribution for each employee coupled with the attractive agency matching contribution provides a strong incentive for employees to participate."
+    cite: "H.R. Conf. Rep. No. 99-606, reprinted in 1986 U.S.C.C.A.N. 1508, 1517 (joint explanatory statement)"
+    link: files/1986-HRept99-606-joint-statement-USCCAN.pdf
+    in_zip: Part 3 › Reports › H.R. Conf. Rep. 99-606.pdf
+99-509:
+  name: Omnibus Budget Reconciliation Act of 1986
+  notes:
+  - "5 U.S.C. 8432 note: the contributions under (c)(1)(B), (1)(C) and (3) are to be made in the 15-day period beginning Apr. 1, 1987."
+100-20:
+  name: FERS technical corrections
+100-238:
+  name: FERS technical corrections
+103-353:
+  name: "Uniformed Services Employment and Reemployment Rights Act of 1994"
+104-93:
+  name: Intelligence Authorization Act for Fiscal Year 1996
+  notes:
+  - "5 U.S.C. 8432 note: applies to offenses occurring on or after Jan. 6, 1996."
+  why:
+  - quote: "This provision closes a loophole that was created when the FERS was established."
+    cite: "H.R. Conf. Rep. No. 104-427, at 24 (1995) (joint explanatory statement)"
+    link: "https://www.govinfo.gov/content/pkg/CRPT-104hrpt427/pdf/CRPT-104hrpt427.pdf#page=24"
+  - quote: "This situation clearly undermines the intent of subchapter II by permitting an employee convicted of espionage to retain the Government’s contributions to the Plan."
+    cite: Id. at 25
+    link: "https://www.govinfo.gov/content/pkg/CRPT-104hrpt427/pdf/CRPT-104hrpt427.pdf#page=25"
+104-186:
+  name: "House of Representatives Administrative Reform Technical Corrections Act"
+104-316:
+  name: General Accounting Office Act of 1996
+  why:
+  - quote: "Subsection (g) transfers from GAO to the Secretary of the Treasury responsibility for prescribing procedures for the deposit in the Treasury of Federal employee contributions to the Civil Service Retirement Fund."
+    cite: "142 Cong. Rec. H9947 (daily ed. Sept. 4, 1996) (section-by-section analysis inserted by Rep. LaTourette)"
+    link: "https://www.govinfo.gov/content/pkg/CREC-1996-09-04/pdf/CREC-1996-09-04-pt1-PgH9940-2.pdf"
+    caveat: "The analysis mentions only the Civil Service Retirement Fund; the same subsection also made this change to § 8432(f)."
+106-361:
+  name: "Act to allow rollovers into the Thrift Savings Plan and to end certain waiting periods (H.R. 208; no short title)"
+  effective: "at the earliest practicable date after Sept. 30, 2000, as set by the Executive Director"
+  why:
+  - quote: "This section amends 5 U.S.C. 8432(b) to eliminate statutorily required waiting periods before employees and Members may contribute to the TSP."
+    cite: S. Rep. No. 106-343, at 5 (2000)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-106srpt343/pdf/CRPT-106srpt343.pdf#page=9"
+    provision: (b)
+  - quote: "This amendment does not affect employer contributions (i.e., Agency Automatic (1%) and Agency Matching Contributions), which remain subject to the mandatory waiting periods."
+    cite: Id.
+    link: "https://www.govinfo.gov/content/pkg/CRPT-106srpt343/pdf/CRPT-106srpt343.pdf#page=9"
+    provision: (b)(4)(C)
+  - quote: "this section amends 5 U.S.C. 8432 to allow the Thrift Savings Plan (TSP) to accept the same roll-over distributions that a (private sector) qualified trust may accept under the Internal Revenue Code (I.R.C.) of 1986."
+    cite: Id. at 4
+    link: "https://www.govinfo.gov/content/pkg/CRPT-106srpt343/pdf/CRPT-106srpt343.pdf#page=8"
+    provision: (j)
+106-554:
+  name: Consolidated Appropriations Act, 2001
+  notes:
+  - "Enacted by reference: H.R. 5666, set out in the appendix to the Act."
+  why_none: "The conference report says only that it “includes a new provision regarding limitations on Federal Thrift Savings Plan contributions” (H.R. Conf. Rep. No. 106-1033)."
+107-304:
+  name: "Act to amend title 5 to allow catch-up contributions to the Thrift Savings Plan (no short title)"
+  effective: "at the earliest practicable date, as set by the Executive Director"
+  why:
+  - quote: "Congress must change laws limiting contributions to the TSP before eligible federal employees can take advantage of the catch-up provisions of the Tax Relief Act."
+    cite: H.R. Rep. No. 107-686, at 2 (2002)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-107hrpt686/pdf/CRPT-107hrpt686.pdf#page=2"
+108-177:
+  name: Intelligence Authorization Act for Fiscal Year 2004
+  why:
+  - quote: "Generally, under current law, Federal employees can only contribute “basic pay” to their Thrift Savings Plans, not bonus monies."
+    cite: "H.R. Conf. Rep. No. 108-381, at 56 (2003) (joint explanatory statement)"
+    link: "https://www.govinfo.gov/content/pkg/CRPT-108hrpt381/pdf/CRPT-108hrpt381.pdf#page=56"
+  - quote: "Treating these performance bonuses as “basic pay” will permit these employees to take full advantage of their ability to contribute to their Thrift Savings Plans"
+    cite: Id. at 56–57
+    link: "https://www.govinfo.gov/content/pkg/CRPT-108hrpt381/pdf/CRPT-108hrpt381.pdf#page=56"
+108-469:
+  name: Thrift Savings Plan Open Elections Act of 2004
+  why:
+  - quote: "This legislation will allow TSP participants to make or modify their salary contributions at any time. Currently, Federal employees and members of the uniformed services who participate in the TSP are only provided two biannual periods to begin, adjust or end their contributions."
+    cite: "150 Cong. Rec. H10034 (daily ed. Nov. 19, 2004) (statement of Rep. Tom Davis, chairman, Committee on Government Reform)"
+    link: "https://www.govinfo.gov/content/pkg/CREC-2004-11-19/pdf/CREC-2004-11-19-pt1-PgH10033.pdf"
+111-31:
+  name: Thrift Savings Plan Enhancement Act of 2009
+  flags:
+  - "The law says to strike “the parenthetical matter” in (b)(1)(B). Only the parenthetical added in 2000 was struck; “(A)” stays. This follows the Code, which reads it as the probable intent of Congress."
+114-92:
+  name: National Defense Authorization Act for Fiscal Year 2016
+  effective: Jan. 1, 2018
+  notes:
+  - "The Code shows these changes from its 2017 edition, when they took effect."
+  flags:
+  - "Drafting error: the new words repeat the clause number, so (b)(2)(D)(ii) reads “(ii) (ii) Except …”. The Code prints it that way, marked “So in original.”"
+  why:
+  - quote: At 2 years of service, a member’s TSP would vest
+    cite: "H.R. Conf. Rep. No. 114-270, at 679 (2015) (joint explanatory statement, describing the House bill)"
+    link: "https://www.govinfo.gov/content/pkg/CRPT-114hrpt270/pdf/CRPT-114hrpt270.pdf#page=711"
+    provision: (g)(2)(C)
+  - quote: "The agreement includes the Senate provision with an amendment to provide government matching contributions in the TSP through 26 years of service."
+    cite: Id.
+    link: "https://www.govinfo.gov/content/pkg/CRPT-114hrpt270/pdf/CRPT-114hrpt270.pdf#page=711"
+    caveat: "This report explains H.R. 1735, which was vetoed. Pub. L. 114-92 (S. 1356) enacted the same § 632 text."
+114-328:
+  name: National Defense Authorization Act for Fiscal Year 2017
+  flags:
+  - "Repealed the 2015 amendment adding (g)(6) before it took effect. (g)(6) never came into force."
+  why:
+  - quote: "This amendment makes a technical correction for the new military retirement plan enacted in that Act relative to defining separation from service under the Thrift Savings Plan."
+    cite: "H.R. Conf. Rep. No. 114-840, at 1055–56 (2016) (joint explanatory statement)"
+    link: "https://www.govinfo.gov/content/pkg/CRPT-114hrpt840/pdf/CRPT-114hrpt840.pdf#page=1097"

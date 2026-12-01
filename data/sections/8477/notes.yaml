@@ -1,0 +1,41 @@
+# Notes for 5 U.S.C. § 8477 (Fiduciary responsibilities; liability and penalties).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+99-335:
+  name: Federal Employees' Retirement System Act of 1986 (§ 101(a))
+  effective: Jan. 1, 1987
+99-514:
+  name: Tax Reform Act of 1986 (§ 2)
+  notes:
+  - "Section 2 renamed the Internal Revenue Code of 1954 the Internal Revenue Code of 1986, and said references to the old name include the new one. The Code shows the new name in (e)(1)(B) on that basis. Pub. L. 100-238 later made the same change expressly."
+99-556:
+  name: "Federal Employees' Retirement System Technical Corrections Act of 1986 (§§ 112, 114(b))"
+  effective: Jan. 1, 1987
+  notes:
+  - "§ 114(a) let the Board set interim procedures for allocating fiduciary duties until the Secretary of Labor issued final regulations, with that authority ending by Dec. 31, 1988 (5 U.S.C. 8477 note)."
+100-238:
+  name: FERS technical corrections (§ 133)
+  effective: "civil actions arising from acts or omissions on or after Oct. 1, 1986"
+  changed:
+  - (e)(1)(A), (B), (D)
+  - replaced (e)(2), (3) with new (2)–(6)
+  - redesignated (e)(4), (5) as (7), (8)
+  notes:
+  - "Section 133(c) would have repealed these changes on Dec. 31, 1990. Pub. L. 101-335 § 8 repealed § 133(c) in July 1990, so the changes stayed."
+  - "§ 133(a)(2) changed “Internal Revenue Code of 1954” to “1986” in (e)(1)(B); that change is already shown under Pub. L. 99-514."
+  why:
+  - quote: "deletes the expiration date from the TSP fiduciary indemnification provisions"
+    cite: "136 Cong. Rec. S9287–88 (daily ed. June 28, 1990) (statement of Sen. Pryor)"
+    link: files/1990-06-28-Cong-Rec-S9287.pdf
+    in_zip: "Part 5 › 1990 Thrift Savings Plan Technical Amendments › June 28 1990 - PL 101-335.pdf"
+    provision: repeal of § 133(c) by Pub. L. 101-335 § 8
+100-366:
+  name: Amendments to FERSA § 307 and title 5 (§ 3(a))
+  effective: "civil actions arising from acts or omissions on or after Oct. 1, 1986"
+111-31:
+  name: "Thrift Savings Plan Enhancement Act of 2009 (div. B of Pub. L. 111-31, § 106(b))"
+113-255:
+  name: Smart Savings Act (§ 3)

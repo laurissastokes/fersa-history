@@ -1,0 +1,18 @@
+# Notes for 5 U.S.C. § 8478 (Bonding).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+99-335:
+  name: Federal Employees' Retirement System Act of 1986 (§ 101(a))
+  effective: Jan. 1, 1987
+99-556:
+  name: "Federal Employees' Retirement System Technical Corrections Act of 1986 (§§ 108, 115)"
+  effective: Jan. 1, 1987
+  notes:
+  - "§ 115 updated the surety-bond citation after the surety laws were recodified in title 31 (Pub. L. 97-258)."
+102-378:
+  name: Technical corrections to title 5 (H.R. 5310) (§ 2(72))
+  notes:
+  - "Conforming change: the Federal Savings and Loan Insurance Corporation had been abolished in 1989."

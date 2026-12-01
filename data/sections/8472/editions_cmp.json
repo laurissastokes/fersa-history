@@ -1,0 +1,281 @@
+[
+ {
+  "edition": "1994",
+  "expected_version": "99-509",
+  "best_match": "99-509",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1995",
+  "expected_version": "99-509",
+  "best_match": "99-509",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1996",
+  "expected_version": "99-509",
+  "best_match": "99-509",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1997",
+  "expected_version": "99-509",
+  "best_match": "99-509",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1998",
+  "expected_version": "99-509",
+  "best_match": "99-509",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1999",
+  "expected_version": "99-509",
+  "best_match": "99-509",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2000",
+  "expected_version": "99-509",
+  "best_match": "99-509",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2002",
+  "expected_version": "99-509",
+  "best_match": "99-509",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2003",
+  "expected_version": "99-509",
+  "best_match": "99-509",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2004",
+  "expected_version": "99-509",
+  "best_match": "99-509",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2005",
+  "expected_version": "99-509",
+  "best_match": "99-509",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2006",
+  "expected_version": "99-509",
+  "best_match": "99-509",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2007",
+  "expected_version": "99-509",
+  "best_match": "99-509",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2008",
+  "expected_version": "99-509",
+  "best_match": "99-509",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2009",
+  "expected_version": "99-509",
+  "best_match": "99-509",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2010",
+  "expected_version": "99-509",
+  "best_match": "99-509",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2011",
+  "expected_version": "99-509",
+  "best_match": "99-509",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2012",
+  "expected_version": "99-509",
+  "best_match": "99-509",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2013",
+  "expected_version": "99-509",
+  "best_match": "99-509",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2014",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2015",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2016",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2017",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2018",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2019",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2020",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2021",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2022",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2023",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2024",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2025",
+  "expected_version": "113-255",
+  "best_match": "113-255",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ }
+]

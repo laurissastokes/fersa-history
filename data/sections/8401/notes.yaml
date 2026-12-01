@@ -1,0 +1,149 @@
+# Notes for 5 U.S.C. § 8401 (Definitions).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+99-335:
+  name: Federal Employees' Retirement System Act of 1986 (§ 101(a))
+  effective: Jan. 1, 1987
+99-556:
+  name: "Federal Employees' Retirement System Technical Corrections Act of 1986"
+  effective: Jan. 1, 1987
+  changed:
+  - (11) closing text and (11)(i)(II)
+  - rewrote (18)
+  - added (19)(C)
+  - redesignated (19)(C) as (D)
+100-238:
+  name: FERS technical corrections (§§ 103, 113)
+  effective: as of Jan. 1, 1987
+  changed:
+  - (11)(i)(II), (iii)
+  - (14)(A)(ii), (B)
+  - (17)
+100-679:
+  name: "Office of Federal Procurement Policy Act Amendments of 1988 (§ 13)"
+101-335:
+  name: Thrift Savings Plan Technical Amendments Act of 1990
+  effective: "second TSP election period after July 17, 1990, or earlier by regulation"
+  changed:
+  - (30), (31) ("and" moved)
+  - added (32)
+101-474:
+  name: "Administrative Office of the United States Courts Personnel Act of 1990 (§ 5(o))"
+  changed:
+  - (11)(i)(I)
+101-508:
+  name: Omnibus Budget Reconciliation Act of 1990 (§ 7202(k))
+  effective: "moves on or after Jan. 1, 1987, between nonappropriated-fund and other Defense or Coast Guard employment"
+  changed:
+  - (11)(A)–(C), (ii)–(iv)
+  - (15)
+  notes:
+  - "In (15) the law strikes “and Gallaudet College;” and inserts words beginning with a comma, which leaves a stray space (“Government , Gallaudet”). Shown without the space, as the Code prints it."
+103-337:
+  name: "National Defense Authorization Act for Fiscal Year 1995 (Reserve Officer Personnel Management Act, § 1677)"
+  effective: Dec. 1, 1994
+103-353:
+  name: "Uniformed Services Employment and Reemployment Rights Act of 1994"
+  effective: reemployments beginning 60 days after Oct. 13, 1994
+  changed:
+  - (11) closing text
+  - (31) closing text
+104-208:
+  name: "Omnibus Consolidated Appropriations Act, 1997 (Thrift Savings Plan Act of 1996, § 206)"
+  effective: Sept. 30, 1996
+  why:
+  - quote: "This unique definition has caused unnecessary confusion and errors in calculations by employing agencies."
+    cite: S. Rep. No. 104-274, at 7 (1996)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-104srpt274/pdf/CRPT-104srpt274.pdf#page=10"
+    in_zip: "Part 5 › 1996 Omnibus Consolidated Appropriations Act › Senate Report 104-274.pdf"
+    provision: (4)
+    caveat: "Describes S. 1080 as reported by the Senate committee. Its provisions were later enacted as part of Pub. L. 104-208."
+105-261:
+  name: "Strom Thurmond National Defense Authorization Act for Fiscal Year 1999 (§ 3154)"
+  effective: first pay period beginning after Oct. 17, 1998
+  changed:
+  - (31), (32) ("and" moved)
+  - added (33)
+  why:
+  - quote: "allow nuclear materials couriers at the Department of Energy (DOE) to retire with full federal benefits after 20 years of service."
+    cite: "H.R. Conf. Rep. No. 105-736, at 819 (1998) (describing the Senate amendment)"
+    link: "https://www.govinfo.gov/content/pkg/CRPT-105hrpt736/pdf/CRPT-105hrpt736.pdf#page=846"
+    provision: (33)
+106-65:
+  name: "National Defense Authorization Act for Fiscal Year 2000 (§ 522(c))"
+106-571:
+  name: "Federal Physicians Comparability Allowance Amendments of 2000 (§ 3(c))"
+  changed:
+  - (32), (33) ("and" moved)
+  - added (34)
+108-83:
+  name: Legislative Branch Appropriations Act, 2004 (§ 104)
+  effective: Sept. 30, 2003
+  notes:
+  - "Section 104(b) let sitting House Members not under FERS elect it within 60 days."
+108-176:
+  name: Vision 100—Century of Aviation Reauthorization Act (§ 226)
+  changed:
+  - (33), (34) ("and" moved)
+  - added (35)
+  why:
+  - quote: "This section allows an air traffic controller who is promoted to a supervisory or managerial position to retain the same retirement benefits as one who was not so promoted."
+    cite: "H.R. Conf. Rep. No. 108-334, at 159 (2003) (describing the House bill)"
+    link: "https://www.govinfo.gov/content/pkg/CRPT-108hrpt334/pdf/CRPT-108hrpt334.pdf#page=159"
+    provision: (35)
+110-181:
+  name: "National Defense Authorization Act for Fiscal Year 2008 (§ 1115)"
+  effective: "separations and academy service before, on, or after Jan. 28, 2008"
+  changed:
+  - (31) closing text
+  why:
+  - quote: "to clarify an existing practice of awarding retirement service credit for time in service as a cadet or midshipman at a military service academy."
+    cite: "H.R. Conf. Rep. No. 110-477, at 1012 (2007) (describing the Senate amendment)"
+    link: "https://www.govinfo.gov/content/pkg/CRPT-110hrpt477/pdf/CRPT-110hrpt477.pdf#page=1044"
+    provision: (31)
+110-161:
+  name: Consolidated Appropriations Act, 2008 (div. E, § 535)
+  effective: "later of June 30, 2008, or the first pay period beginning at least 6 months after Dec. 26, 2007"
+  changed:
+  - (34), (35) ("and" moved)
+  - added (36)
+  notes:
+  - "Enacted before Pub. L. 110-181 but effective after it, so it is applied second. The Code's 2007 edition, printed before 110-181, shows this change without 110-181's."
+111-84:
+  name: "National Defense Authorization Act for Fiscal Year 2010 (§ 1904)"
+  why:
+  - quote: "to redeposit their earlier contributions, plus interest, upon reemployment with the Federal Government."
+    cite: "H.R. Conf. Rep. No. 111-288, at 865 (2009) (describing the House bill)"
+    link: "https://www.govinfo.gov/content/pkg/CRPT-111hrpt288/pdf/CRPT-111hrpt288.pdf#page=895"
+    provision: (19)(C)
+112-96:
+  name: "Middle Class Tax Relief and Job Creation Act of 2012 (§ 5001)"
+  changed:
+  - (35), (36) ("and" moved)
+  - added (37)
+  why:
+  - quote: "increase by 2.3 percent the employee pension contribution for federal employees entering service after December 31, 2012, who have less than 5 years of creditable civilian service."
+    cite: H.R. Conf. Rep. No. 112-399, at 140 (2012)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-112hrpt399/pdf/CRPT-112hrpt399.pdf#page=144"
+    provision: (37)
+113-67:
+  name: Bipartisan Budget Act of 2013 (§ 401)
+  changed:
+  - (36), (37) ("and" moved)
+  - (37)(B)
+  - added (38)
+116-126:
+  name: Representative Payee Fraud Prevention Act of 2019 (§ 2)
+  effective: "Mar. 18, 2020; applies from the effective date of OPM regulations"
+  changed:
+  - (37), (38) ("and" moved)
+  - added (39)
+  why:
+  - quote: "closes a loophole that currently exists in statute whereby the embezzlement or conversion of Social Security and Veterans’ benefits by representative payees is a Federal felony, but the same embezzlement or conversion of benefits provided to Federal retirees through the Federal retirement system is not."
+    cite: S. Rep. No. 116-56, at 1–2 (2019)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-116srpt56/pdf/CRPT-116srpt56.pdf#page=3"
+    provision: (39)
+    caveat: "Describes S. 1430, the Senate companion bill of the same name. Pub. L. 116-126 was enacted from H.R. 5214."

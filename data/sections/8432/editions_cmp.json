@@ -1,0 +1,312 @@
+[
+ {
+  "edition": "1994",
+  "expected_version": "103-353",
+  "best_match": "103-353",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1995",
+  "expected_version": "104-93",
+  "best_match": "104-93",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1996",
+  "expected_version": "104-316",
+  "best_match": "104-316",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1997",
+  "expected_version": "104-316",
+  "best_match": "104-316",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1998",
+  "expected_version": "104-316",
+  "best_match": "104-316",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "1999",
+  "expected_version": "104-316",
+  "best_match": "104-316",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2000",
+  "expected_version": "106-554",
+  "best_match": "106-554",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2001",
+  "error": "no section text"
+ },
+ {
+  "edition": "2002",
+  "expected_version": "107-304",
+  "best_match": "107-304",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2003",
+  "expected_version": "108-177",
+  "best_match": "108-177",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2004",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2005",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2006",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2007",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2008",
+  "expected_version": "108-469",
+  "best_match": "108-469",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2009",
+  "expected_version": "111-31",
+  "best_match": "111-31",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2010",
+  "expected_version": "111-31",
+  "best_match": "111-31",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2011",
+  "expected_version": "111-31",
+  "best_match": "111-31",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2012",
+  "expected_version": "111-31",
+  "best_match": "111-31",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2013",
+  "expected_version": "111-31",
+  "best_match": "111-31",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2014",
+  "expected_version": "111-31",
+  "best_match": "111-31",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2015",
+  "expected_version": "114-92",
+  "best_match": "111-31",
+  "best_ratio": 1.0,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 114-92",
+   "+++ U.S.C. 2015 ed.",
+   "-(ii) (ii) Except in the case of a full TSP member (as defined in section 8440e(a)), members of the uniformed services shall not be eligible individuals for purposes of this paragraph.",
+   "-(E) Sections 8351(a)(1), 8440a(a)(1), 8440b(a)(1), 8440c(a)(1), 8440d(a)(1), and 8440e(b)(1) shall be applied in a manner consistent with the purposes of this paragraph.",
+   "-(F) Notwithstanding any other provision of this paragraph, if a full TSP member (as defined in section 8440e(a)) has declined automatic enrollment into the Thrift Savings Plan for a year, the full TSP member shall be automatically reenrolled on January 1 of the succeeding year, with contributions under subsection (a) at the default percentage of basic pay.",
+   "+(ii) Members of the uniformed services shall not be eligible individuals for purposes of this paragraph.",
+   "+(E) Sections 8351(a)(1), 8440a(a)(1), 8440b(a)(1), 8440c(a)(1), 8440d(a)(1), and 8440e(a)(1) shall be applied in a manner consistent with the purposes of this paragraph.",
+   "-(iii) a position in the Executive branch which is excepted from the competitive service by the Office by reason of the confidential and policy-determining character of the position;",
+   "-(B) 3 years of civilian service in the case of an employee who is not serving in a position described in subparagraph (A) at the time of separation; or",
+   "-(C) 2 years of service in the case of a member of the uniformed services.",
+   "+(iii) a position in the Executive branch which is excepted from the competitive service by the Office by reason of the confidential and policy-determining character of the position; or",
+   "+(B) 3 years of civilian service in the case of an employee who is not serving in a position described in subparagraph (A) at the time of separation.",
+   "-(6) For purposes of this subsection, a member of the uniformed services shall be considered to have separated from Government employment if the member is discharged or released from service in the uniformed services."
+  ]
+ },
+ {
+  "edition": "2016",
+  "expected_version": "114-328",
+  "best_match": "111-31",
+  "best_ratio": 1.0,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 114-328",
+   "+++ U.S.C. 2016 ed.",
+   "-(ii) (ii) Except in the case of a full TSP member (as defined in section 8440e(a)), members of the uniformed services shall not be eligible individuals for purposes of this paragraph.",
+   "-(E) Sections 8351(a)(1), 8440a(a)(1), 8440b(a)(1), 8440c(a)(1), 8440d(a)(1), and 8440e(b)(1) shall be applied in a manner consistent with the purposes of this paragraph.",
+   "-(F) Notwithstanding any other provision of this paragraph, if a full TSP member (as defined in section 8440e(a)) has declined automatic enrollment into the Thrift Savings Plan for a year, the full TSP member shall be automatically reenrolled on January 1 of the succeeding year, with contributions under subsection (a) at the default percentage of basic pay.",
+   "+(ii) Members of the uniformed services shall not be eligible individuals for purposes of this paragraph.",
+   "+(E) Sections 8351(a)(1), 8440a(a)(1), 8440b(a)(1), 8440c(a)(1), 8440d(a)(1), and 8440e(a)(1) shall be applied in a manner consistent with the purposes of this paragraph.",
+   "-(iii) a position in the Executive branch which is excepted from the competitive service by the Office by reason of the confidential and policy-determining character of the position;",
+   "-(B) 3 years of civilian service in the case of an employee who is not serving in a position described in subparagraph (A) at the time of separation; or",
+   "-(C) 2 years of service in the case of a member of the uniformed services.",
+   "+(iii) a position in the Executive branch which is excepted from the competitive service by the Office by reason of the confidential and policy-determining character of the position; or",
+   "+(B) 3 years of civilian service in the case of an employee who is not serving in a position described in subparagraph (A) at the time of separation."
+  ]
+ },
+ {
+  "edition": "2017",
+  "expected_version": "114-328",
+  "best_match": "114-328",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2018",
+  "expected_version": "114-328",
+  "best_match": "114-328",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2019",
+  "expected_version": "114-328",
+  "best_match": "114-328",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2020",
+  "expected_version": "114-328",
+  "best_match": "114-328",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2021",
+  "expected_version": "114-328",
+  "best_match": "114-328",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2022",
+  "expected_version": "114-328",
+  "best_match": "114-328",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2023",
+  "expected_version": "114-328",
+  "best_match": "114-328",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2024",
+  "expected_version": "114-328",
+  "best_match": "114-328",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2025",
+  "expected_version": "114-328",
+  "best_match": "114-328",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ }
+]

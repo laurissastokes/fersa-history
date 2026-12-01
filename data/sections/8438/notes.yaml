@@ -1,0 +1,61 @@
+# Notes for 5 U.S.C. § 8438 (Investment of Thrift Savings Fund).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+99-335:
+  name: Federal Employees' Retirement System Act of 1986
+100-43:
+  name: Thrift Savings Fund Investment Act of 1987
+100-366:
+  name: FERS and TSP technical amendments (S. 2188)
+  notes:
+  - "5 U.S.C. 8438 note: applies to earnings on contributions made on or after Apr. 1, 1987."
+101-335:
+  name: Thrift Savings Plan Technical Amendments Act of 1990
+  effective: "second TSP election period after July 17, 1990, or earlier by regulation"
+  changed:
+  - struck (e) (the G Fund investment phase-in)
+  - redesignated (f)–(i) as (e)–(h)
+  - updated cross-references
+  why:
+  - quote: "This bill eliminates a 10-year phase-in period for FERS participants' investments in the C and F funds. The original intent of the phase-in was to avoid any budget impact. However, OMB and CBO have decided to treat the thrift plan as off-budget and, therefore, there is no need to protect the budget."
+    cite: "136 Cong. Rec. S9287–88 (daily ed. June 28, 1990) (statement of Sen. Pryor)"
+    link: files/1990-06-28-Cong-Rec-S9287.pdf
+    in_zip: "Part 5 › 1990 Thrift Savings Plan Technical Amendments › June 28 1990 - PL 101-335.pdf"
+102-378:
+  name: Technical corrections to title 5 (H.R. 5310)
+104-208:
+  name: "Omnibus Consolidated Appropriations Act, 1997 (Thrift Savings Plan provisions)"
+  changed:
+  - added the S Fund and I Fund to (a) and (b)
+  why:
+  - quote: "Last year, the Federal Retirement Thrift Investment Board proposed that the Congress authorize new investment choices for participants in addition to the three that are currently available. The Plan has matured to the point where the additional investment options can be easily integrated by the Board."
+    cite: S. Rep. No. 104-274, at 2 (1996)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-104srpt274/pdf/CRPT-104srpt274.pdf#page=5"
+    in_zip: "Part 5 › 1996 Omnibus Consolidated Appropriations Act › Senate Report 104-274.pdf"
+    caveat: "Describes S. 1080 as reported by the Senate committee. Its provisions were later enacted as part of Pub. L. 104-208."
+104-316:
+  name: General Accounting Office Act of 1996
+  why:
+  - quote: "Subsection (i) deletes the requirement that the Secretary of the Treasury send GAO copies of reports to the Congress on the operation and status of the Thrift Savings Fund."
+    cite: "142 Cong. Rec. H9947 (daily ed. Sept. 4, 1996) (section-by-section analysis inserted by Rep. LaTourette)"
+    link: "https://www.govinfo.gov/content/pkg/CREC-1996-09-04/pdf/CREC-1996-09-04-pt1-PgH9940-2.pdf"
+111-31:
+  name: Thrift Savings Plan Enhancement Act of 2009
+113-255:
+  name: Smart Savings Act
+  effective: Sept. 5, 2015 (effective date of the implementing guidance)
+  why:
+  - quote: "would change the default investment fund for Thrift Savings Plan (TSP) participants from the G Fund to an age-appropriate asset allocation fund"
+    cite: H.R. Rep. No. 113-507, at 1–2 (2014)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-113hrpt507/pdf/CRPT-113hrpt507.pdf#page=1"
+  - quote: "Enrolling new workers in an age-appropriate L Fund would allow their contributions to be allocated across equity and bond markets, providing the sort of age-appropriate asset diversification recommended by most retirement experts."
+    cite: Id. at 3
+    link: "https://www.govinfo.gov/content/pkg/CRPT-113hrpt507/pdf/CRPT-113hrpt507.pdf#page=3"
+114-92:
+  name: National Defense Authorization Act for Fiscal Year 2016
+  effective: Jan. 1, 2018
+  notes:
+  - The Code shows this change from its 2017 edition.

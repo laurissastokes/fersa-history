@@ -1,0 +1,52 @@
+name: Suggest an explanation
+description: Point to legislative history that explains why a provision was added or changed.
+title: "Explanation: "
+labels: [explanation]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please give a short, exact quotation and a pinpoint cite. The site quotes only the
+        source's own words, so a paraphrase or summary can't be used as-is.
+  - type: input
+    id: section
+    attributes:
+      label: Section (5 U.S.C. §)
+      placeholder: "8433"
+    validations:
+      required: true
+  - type: input
+    id: law
+    attributes:
+      label: Law or bill version
+      placeholder: "Pub. L. 103-226"
+    validations:
+      required: true
+  - type: input
+    id: provision
+    attributes:
+      label: Provision explained (optional)
+      placeholder: "(b)(4)"
+  - type: textarea
+    id: quote
+    attributes:
+      label: Quotation (exact words)
+      description: Keep it to the sentence or two that gives the reason.
+    validations:
+      required: true
+  - type: input
+    id: cite
+    attributes:
+      label: Pinpoint citation
+      placeholder: "S. Rep. No. 103-223, at 9 (1994)"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to an official copy (govinfo.gov or congress.gov), if there is one
+  - type: textarea
+    id: comments
+    attributes:
+      label: Anything else (optional)
+      description: For example, a limit on what the quotation covers.

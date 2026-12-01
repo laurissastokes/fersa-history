@@ -1,0 +1,251 @@
+# Changes with no 'why' explanation yet, and where to look next.
+# Remove an item once its explanation is added to that section's notes.yaml.
+- section: '8432'
+  law: 99-509
+  next: Conference report H. Rept. 99-1012 (not on govinfo); 1986 bound Cong. Rec. (deferred)
+- section: '8432'
+  law: 100-20
+  next: 1987 bound Cong. Rec., Mar. 12 (House) and Mar. 25 (Senate) (deferred)
+- section: '8432'
+  law: 100-238
+  next: House hearing in Part 4 (link only); 1987 bound Cong. Rec. (deferred)
+- section: '8432'
+  law: 103-353
+  next: H. Rept. 103-65 and S. Rept. 103-158 (not on govinfo); 1994 Cong. Rec.
+- section: '8432'
+  law: 104-186
+  next: Closer read of H. Rept. 104-482
+- section: '8432'
+  law: 106-554
+  next: Conf. Rept. 106-1033 mentions only; Dec. 2000 Cong. Rec. floor statements
+- section: '8432'
+  law: 111-31
+  next: H. Rept. 111-58 pt. 2 (govinfo address not found); 2009 Cong. Rec.
+- section: '8433'
+  law: 100-238
+  next: same as § 8432 entry
+- section: '8433'
+  law: 102-484
+  next: Conf. Rept. 102-966 (not on govinfo); 1992 Cong. Rec. (deferred)
+- section: '8433'
+  law: 103-353
+  next: same as § 8432 entry
+- section: '8433'
+  law: 106-65
+  next: Conf. Rept. 106-301 (govinfo)
+- section: '8433'
+  law: 108-469
+  next: technical correction; Cong. Rec. Nov. 19, 2004 statement covers other provisions
+- section: '8433'
+  law: 111-31
+  next: same as § 8432 entry
+- section: '8434'
+  law: 100-238
+  next: same as § 8432 entry
+- section: '8435'
+  law: 102-484
+  next: Conf. Rept. 102-966 (not on govinfo); 1992 bound Cong. Rec. (deferred)
+- section: 8433, 8435
+  law: 101-335
+  next: House floor debate Apr. 24, 1990 (H1638-41, in Part 5) is multi-column OCR; read from page images if a fuller explanation is wanted
+- section: '8437'
+  law: 100-238
+  next: same as § 8432 entry
+- section: '8437'
+  law: 111-31
+  next: same as § 8432 entry
+- section: '8437'
+  law: 115-397
+  next: Floor debate (Dec. 13, 2018) reprints the bill without explaining § 111(b); no committee report
+- section: '8437'
+  law: 103-358
+  next: Pinpoint page for 140 Cong. Rec. (Sept. 19, 1994) needs the bound Record (deferred); H. Rept. 103-721 not on govinfo
+- section: '8438'
+  law: 100-43
+  next: S. 1177 (1987); no report in zips; 1987 bound Cong. Rec. (deferred)
+- section: '8438'
+  law: 100-366
+  next: S. 2188 (1988); Cong. Rec. June 1988 bound (deferred)
+- section: '8438'
+  law: 102-378
+  next: technical correction; 1992 bound Cong. Rec. (deferred)
+- section: '8438'
+  law: 111-31
+  next: same as § 8432 entry
+- section: '8438'
+  law: 114-92
+  next: Conf. Rept. 114-270 discusses § 632 generally but not the default-fund change
+- section: '8439'
+  law: 106-361
+  next: S. Rept. 106-343 does not discuss §§ 2(b)(4)–(5)
+- section: '8439'
+  law: 106-65
+  next: Conf. Rept. 106-301 (govinfo), not yet read
+- section: '8439'
+  law: 108-469
+  next: Floor statements (Nov. 19, 2004) do not address (c)(2)
+- section: '8439'
+  law: 111-31
+  next: same as § 8432 entry
+- section: '8439'
+  law: 113-255
+  next: H. Rept. 113-507 does not explain (d)(2); its reported text required a signed acknowledgment, the enacted text only delivery of the information
+- section: '8440'
+  law: 100-202
+  next: 1987 continuing resolution; bound Cong. Rec. (deferred)
+- section: '8440'
+  law: 102-378
+  next: technical correction
+- section: '8440'
+  law: 103-353
+  next: technical (Code year update)
+- section: 8440a
+  law: 100-654
+  next: House hearings in Part 4 (link only); 1988 bound Cong. Rec. (deferred)
+- section: 8440a
+  law: 106-554
+  next: same as § 8432 entry
+- section: 8440b
+  law: 100-659
+  next: Hearing record in Part 5 (link only); 1988 bound Cong. Rec. (deferred)
+- section: 8440b
+  law: 104-208
+  next: “of the distribution” in (b)(7) not explained in S. Rept. 104-274
+- section: 8440b
+  law: 106-554
+  next: same as § 8432 entry
+- section: 8440c
+  law: 101-650
+  next: Senate Judiciary report on the Judicial Improvements Act of 1990 (pre-1995, not on govinfo); 1990 bound Cong. Rec. (deferred)
+- section: 8440c
+  law: 102-198
+  next: 1991 bound Cong. Rec. (deferred); technical-corrections bill, no report found
+- section: 8440c
+  law: 104-208
+  next: “of the distribution” in (b)(7) not explained in S. Rept. 104-274
+- section: 8440c
+  law: 106-554
+  next: same as § 8432 entry
+- section: 8440d
+  law: 102-82
+  next: Hearing record in Part 5 (link only, image-only scan); S. Rept./H. Rept. on H.R. 153 (1991, not on govinfo); 1991 bound Cong. Rec. (deferred)
+- section: 8440d
+  law: 106-361
+  next: S. Rept. 106-343 explains § 8432(b) only; the (a)(2) conforming change is not discussed
+- section: 8440d
+  law: 106-554
+  next: same as § 8432 entry
+- section: 8440e
+  law: 106-554
+  next: same as § 8432 entry
+- section: 8440f
+  law: 106-554
+  next: same as § 8432 entry
+- section: '8351'
+  law: 100-238
+  next: H. Rept. 100-374 (1987, not on govinfo); 133 Cong. Rec. (Dec. 1987) (deferred)
+- section: '8351'
+  law: 102-183
+  next: conference report on the FY1992 intelligence authorization (not on govinfo); 1991 bound Cong. Rec. (deferred)
+- section: '8351'
+  law: 102-484
+  next: same as § 8433 entry
+- section: '8351'
+  law: 103-353
+  next: same as § 8432 entry
+- section: '8351'
+  law: 106-554
+  next: same as § 8432 entry
+- section: '8401'
+  law: 99-556
+  next: 1986 bound Cong. Rec. (deferred); GAO history in Part 4 lists sources
+- section: '8401'
+  law: 100-238
+  next: H. Rept. 100-374 (not on govinfo); 133 Cong. Rec. (Dec. 1987) (deferred)
+- section: '8401'
+  law: 100-679
+  next: 1988 reports (not on govinfo); bound Cong. Rec. (deferred)
+- section: '8401'
+  law: 101-335
+  next: 'nonforfeitable-balance definition (32): Pryor statement, Part 5 (not yet checked for this point)'
+- section: '8401'
+  law: 101-474
+  next: 1990 reports (not on govinfo); bound Cong. Rec. (deferred)
+- section: '8401'
+  law: 101-508
+  next: OBRA 1990 conference report H. Rept. 101-964 (not on govinfo)
+- section: '8401'
+  law: 103-337
+  next: conforming cite change; no explanation expected
+- section: '8401'
+  law: 103-353
+  next: same as § 8432 entry
+- section: '8401'
+  law: 106-65
+  next: Conf. Rept. 106-301 discusses § 522 but not the (30) definition
+- section: '8401'
+  law: 106-571
+  next: no report found on govinfo by search; Cong. Rec. Dec. 2000 (not yet searched)
+- section: '8401'
+  law: 108-83
+  next: Conf. Rept. 108-279 reprints § 104 without explanation; Cong. Rec. 2003
+- section: '8401'
+  law: 110-161
+  next: H. Rept. 110-122 (DHS authorization bill, not enacted) describes a similar CBP provision; 2008 omnibus explanatory statement (Cong. Rec., Dec. 17, 2007)
+- section: '8401'
+  law: 113-67
+  next: no committee report; Cong. Rec. Dec. 2013
+- section: '8402'
+  law: 99-556
+  next: same as § 8401 entry
+- section: '8402'
+  law: 100-238
+  next: same as § 8401 entry
+- section: '8402'
+  law: 100-659
+  next: same as § 8440b entry
+- section: '8402'
+  law: 101-94
+  next: 1989 reports (not on govinfo); bound Cong. Rec. (deferred)
+- section: '8402'
+  law: 101-474
+  next: same as § 8401 entry
+- section: '8402'
+  law: 101-650
+  next: same as § 8440c entry
+- section: '8402'
+  law: 104-53
+  next: H. Rept. 104-141, at 22, says only that the bill includes language requested by CBO
+- section: '8402'
+  law: 104-186
+  next: H. Rept. 104-482 (technical; renaming of House officer)
+- section: '8402'
+  law: 105-274
+  next: committee report on the D.C. Courts technical corrections bill (not yet searched)
+- section: 8478a
+  law: 99-556
+  next: same as § 8401 entry
+- section: '8480'
+  law: 111-31
+  next: same as § 8432 entry (H. Rept. 111-58 pt. 2)
+- section: '8472'
+  law: 99-509
+  next: OBRA 1986 conference report H. Rept. 99-1012 (not on govinfo); 1986 bound Cong. Rec. (deferred)
+- section: '8478'
+  law: 99-556
+  next: '§ 108 (Council members dropped from the fiduciary exception): same as § 8401 entry'
+- section: '8477'
+  law: 99-556
+  next: same as § 8401 entry
+- section: '8477'
+  law: 100-238
+  next: H. Rept. 100-374 (not on govinfo); House hearing in Part 4 (link only); 133 Cong. Rec. Dec. 1987 (deferred)
+- section: '8477'
+  law: 100-366
+  next: 1988 reports (not on govinfo); bound Cong. Rec. (deferred)
+- section: '8477'
+  law: 111-31
+  next: same as § 8432 entry
+- section: '8477'
+  law: 113-255
+  next: H. Rept. 113-507 does not discuss § 3 (fiduciary protections); 2014 Cong. Rec. (not yet searched)

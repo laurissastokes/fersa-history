@@ -1,0 +1,25 @@
+# Notes for 5 U.S.C. § 8473 (Employee Thrift Advisory Council).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+99-335:
+  name: Federal Employees' Retirement System Act of 1986 (§ 101(a))
+  effective: Jan. 1, 1987
+  flags:
+  - "The Statutes at Large prints (c)(3)(A) without a period after the last word (“original appointment”). The Code adds one; every annual edition shows it."
+103-89:
+  name: "Performance Management and Recognition System Termination Act (§ 3(b)(1)(N))"
+  effective: as of Nov. 1, 1993
+  notes:
+  - "Conforming change: the Act ended the Performance Management and Recognition System, so the Council seat that represented its members now represents supervisors and management officials."
+106-65:
+  name: "National Defense Authorization Act for Fiscal Year 2000 (§ 661(a)(6))"
+  effective: "180 days after Oct. 30, 2000 (as amended by Pub. L. 106-398), unless postponed"
+  notes:
+  - "Added a 15th Council seat for uniformed services participants, who joined the TSP under the same Act (§ 8440e). The Code printed the change from its 2002 edition."
+117-286:
+  name: "Codification of the Federal Advisory Committee Act into title 5 (§ 4(a)(10))"
+  notes:
+  - "Conforming change: the Federal Advisory Committee Act was moved into title 5 as chapter 10."

@@ -1,0 +1,23 @@
+# Notes for 5 U.S.C. § 8440 (Tax treatment of the Thrift Savings Fund).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+99-335:
+  name: Federal Employees' Retirement System Act of 1986
+100-202:
+  name: Continuing appropriations for fiscal year 1988
+  changed:
+  - (a)(3)
+  - replaced (b) (nondiscrimination rules)
+100-647:
+  name: Technical and Miscellaneous Revenue Act of 1988
+  effective: as if included in the Tax Reform Act of 1986
+  flags:
+  - "This law's amendment to (a)(3) could not be carried out: it inserts text after “subsection (b)”, words Pub. L. 100-202 had already struck. The Code notes the same. Pub. L. 102-378 later made the intended change."
+102-378:
+  name: Technical corrections to title 5 (H.R. 5310)
+  effective: Nov. 10, 1988 (retroactive)
+103-353:
+  name: "Uniformed Services Employment and Reemployment Rights Act of 1994"

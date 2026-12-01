@@ -1,0 +1,49 @@
+# Notes for 5 U.S.C. § 8440c (Court of Federal Claims judges).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+101-650:
+  name: Judicial Improvements Act of 1990 (title III, § 306(d))
+  effective: "applies to Claims Court judges in active service on or after Dec. 1, 1990"
+  notes:
+  - "Enacted as § 8440b, while the bankruptcy-judge section had also just been numbered § 8440b. Renumbered § 8440c in 1991."
+102-198:
+  name: "Technical corrections to the Judicial Improvements Act of 1990"
+  effective: "Dec. 9, 1991; new paragraphs (8) and (9) effective as of Jan. 1, 1991, for judges retiring on or after that date"
+  notes:
+  - "Renumbered this section § 8440c. It also renumbered the veterans-appeals judges section, then a second § 8440c, as § 8440d."
+102-572:
+  name: "Federal Courts Administration Act of 1992, § 902 (court renamed)"
+  effective: Oct. 29, 1992
+  notes:
+  - "Section 902(b) made every reference in law to the Claims Court a reference to the Court of Federal Claims; it did not amend this section’s words. The Code’s editors substituted the new name throughout, and the change appears in the 1994 edition."
+103-226:
+  name: Federal Workforce Restructuring Act of 1994
+  effective: Mar. 30, 1995, or earlier by regulation
+  why:
+  - quote: "Subsection (g) of section 8 amends section 8440c of title 5, relating to TSP participation by Claims Court judges, to provide that all TSP withdrawal options are available to such judges upon the occurrence of any of the events that entitle them to withdraw their TSP accounts."
+    cite: S. Rep. No. 103-223, at 9 (1994)
+    link: "https://www.govinfo.gov/content/pkg/SERIALSET-14221_00_00-005-0223-0000/pdf/SERIALSET-14221_00_00-005-0223-0000.pdf#page=11"
+    in_zip: "Part 5 › 1994 Workforce Restructuring Act › Senate Report 103-223.pdf"
+    caveat: "Describes S. 1535 as reported by the Senate committee, where this was § 8. It was enacted as § 9 of Pub. L. 103-226."
+104-208:
+  name: "Omnibus Consolidated Appropriations Act, 1997 (Thrift Savings Plan provisions)"
+  effective: Sept. 30, 1996
+  why:
+  - quote: "Section 205 would eliminate the requirement that the Executive Director automatically pay, upon separation, a nonforfeitable account balance of $3,500 or less where FERS employees who are justices or judges as defined by section 451 of title 28, bankruptcy judges and magistrates, or Court of Federal Claims judges, fail to make a valid withdrawal election"
+    cite: S. Rep. No. 104-274, at 7 (1996)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-104srpt274/pdf/CRPT-104srpt274.pdf#page=10"
+    in_zip: "Part 5 › 1996 Omnibus Consolidated Appropriations Act › Senate Report 104-274.pdf"
+    provision: (b)(8)
+    caveat: "Describes S. 1080 as reported by the Senate committee. Its provisions were later enacted as part of Pub. L. 104-208."
+106-554:
+  name: Consolidated Appropriations Act, 2001
+108-469:
+  name: Thrift Savings Plan Open Elections Act of 2004
+  why:
+  - quote: "This legislation will allow TSP participants to make or modify their salary contributions at any time. Currently, Federal employees and members of the uniformed services who participate in the TSP are only provided two biannual periods to begin, adjust or end their contributions."
+    cite: "150 Cong. Rec. H10034 (daily ed. Nov. 19, 2004) (statement of Rep. Tom Davis, chairman, Committee on Government Reform)"
+    link: "https://www.govinfo.gov/content/pkg/CREC-2004-11-19/pdf/CREC-2004-11-19-pt1-PgH10033.pdf"
+    provision: (a)(2)

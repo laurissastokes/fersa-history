@@ -1,0 +1,50 @@
+# Notes for 5 U.S.C. § 8435 (Protections for spouses and former spouses).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+99-335:
+  name: Federal Employees' Retirement System Act of 1986
+101-335:
+  name: Thrift Savings Plan Technical Amendments Act of 1990
+  effective: "§ 5: as of Apr. 1, 1987; § 6: second TSP election period after July 17, 1990, or earlier by regulation"
+  why:
+  - quote: "clarifies the distinction between the date an annuity is purchased and the date an annuity commences"
+    cite: "136 Cong. Rec. S9287–88 (daily ed. June 28, 1990) (statement of Sen. Pryor)"
+    link: files/1990-06-28-Cong-Rec-S9287.pdf
+    in_zip: "Part 5 › 1990 Thrift Savings Plan Technical Amendments › June 28 1990 - PL 101-335.pdf"
+    provision: (c), (d)
+  - quote: "These amendments are intended to make it easier for the Thrift Investment Board to administer the plan."
+    cite: "136 Cong. Rec. S9287–88 (daily ed. June 28, 1990) (statement of Sen. Pryor)"
+    link: files/1990-06-28-Cong-Rec-S9287.pdf
+    in_zip: "Part 5 › 1990 Thrift Savings Plan Technical Amendments › June 28 1990 - PL 101-335.pdf"
+102-484:
+  name: National Defense Authorization Act for Fiscal Year 1993
+  effective: separations after Dec. 31, 1993, or earlier by regulation
+103-226:
+  name: Federal Workforce Restructuring Act of 1994
+  effective: Mar. 30, 1995, or earlier by regulation
+  changed:
+  - amended (a)(1)
+  - struck (b)
+  - redesignated (c)–(i) as (b)–(h)
+  - rewrote (b)(2)
+  - updated cross-references
+  why:
+  - quote: "Subsection (d) of section 8 makes changes to the spousal rights provisions of section 8435 of title 5 to afford the same treatment to spouses of all participants covered by FERS who separate from Government employment and who now have identical withdrawal options."
+    cite: S. Rep. No. 103-223, at 9 (1994)
+    link: "https://www.govinfo.gov/content/pkg/SERIALSET-14221_00_00-005-0223-0000/pdf/SERIALSET-14221_00_00-005-0223-0000.pdf#page=11"
+    in_zip: "Part 5 › 1994 Workforce Restructuring Act › Senate Report 103-223.pdf"
+    caveat: "Describes S. 1535 as reported by the Senate committee, where this was § 8. It was enacted as § 9 of Pub. L. 103-226."
+104-208:
+  name: "Omnibus Consolidated Appropriations Act, 1997 (Thrift Savings Plan provisions)"
+  effective: "Sept. 30, 1996; withdrawals and elections from the date set by the Executive Director"
+  flags:
+  - "Misprint: the law twice says to insert “and (h)” after “8344(g)”, which does not appear in the section. The Code inserts it after “8433(g)” as the probable intent of Congress, and so does this text."
+  why:
+  - quote: "Section 204 contains technical amendments eliminating references to changes of a withdrawal election and expanding the notice and consent portions of the statute available to spouses of FERS employees to apply to the new in-service withdrawals in the same manner they currently apply to loans."
+    cite: S. Rep. No. 104-274, at 7 (1996)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-104srpt274/pdf/CRPT-104srpt274.pdf#page=10"
+    in_zip: "Part 5 › 1996 Omnibus Consolidated Appropriations Act › Senate Report 104-274.pdf"
+    caveat: "Describes S. 1080 as reported by the Senate committee. Its provisions were later enacted as part of Pub. L. 104-208."

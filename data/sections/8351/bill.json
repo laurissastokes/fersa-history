@@ -1,0 +1,60 @@
+{
+ "note": "Neither bill had a separate CSRS section. The House bill let CSRS employees join the TSP through its subchapter definitions (§ 8431); the conference agreement put CSRS participation in a new § 8351.",
+ "versions": [
+  {
+   "label": "H.R. 3660, as introduced",
+   "date": "1985-10-31",
+   "file": "Part 1 › Bills › HR 3660, 99th Cong., 1st Sess. (Oct. 31, 1985).pdf",
+   "chamber": "House",
+   "id": "hr3660_ih",
+   "bill_secs": [
+    "8431"
+   ],
+   "lines": [
+    "§ 8431. Definitions",
+    "For the purpose of this subchapter—",
+    "(1) the term \"employee\" means an employee as defined by section 8331(1) or 8401(11) of this title; and",
+    "(2) the term \"Member\" means a Member as defined by section 8331(2) or 8401(20) of this title."
+   ],
+   "href": "files/1985-10-31-HR3660-introduced.pdf"
+  },
+  {
+   "id": "conf",
+   "label": "Conference agreement (H. Rept. 99-606)",
+   "date": "1986-05-16",
+   "chamber": "Conference",
+   "lines": [
+    "§ 8351. Participation in the Thrift Savings Plan",
+    "(a)(1) An employee or Member may elect to contribute to the Thrift Savings Fund established by section 8437 of this title.",
+    "(2) An election may be made under paragraph (1) only during a period provided under section 8432(b) for individuals who are subject to chapter 84 of this title.",
+    "(b)(1) Except as otherwise provided in this subsection, the provisions of subchapters III and VII of chapter 84 of this title shall apply with respect to employees and Members making contributions to the Thrift Savings Fund under subsection (a) of this section.",
+    "(2) An employee or Member may contribute to the Thrift Savings Fund in any pay period any amount not exceeding 5 percent of the amount of the employee's or Member's basic pay for such period.",
+    "(3) No contributions may be made by an employing agency for the benefit of an employee or Member under section 8432(c) of this title.",
+    "(4) Section 8433(b) of this title applies to any employee or Member who elects to make contributions to the Thrift Savings Fund under subsection (a) of this section and separates from Government employment entitled to an immediate annuity under this subchapter (including a disability retirement annuity under section 8337 of this title) or separates from Government employment entitled to benefits under subchapter I of chapter 81 of this title.",
+    "(5) Section 8433(c) of this title applies to any employee or Member who elects to make contributions to the Thrift Savings Fund under subsection (a) of this section and separates entitled to a deferred annuity under this subchapter.",
+    "(6) Section 8433(d) of this title applies to any employee or Member who elects to make contributions to the Thrift Savings Fund under subsection (a) of this section and separates from the service before becoming entitled to an immediate or deferred annuity under this subchapter.",
+    "(7)(A) The provisions of section 8435 of this title that require a waiver or consent by the spouse of an employee or Member (or former employee or Member) shall not apply with respect to sums in the Thrift Savings Fund contributed by the employee or Member (or former employee or Member) and earnings in the fund attributable to such sums.",
+    "(B) An election, change of election, or modification (relating to the commencement date of a deferred annuity) authorized by subchapter III of chapter 84 of this title shall be effective in the case of a married employee or Member, and a loan may be approved under section 8433(i) of this title in such case, only after the Executive Director notifies the employee's or Member's spouse that the election, change of election, or modification has been made or that the Executive Director has received an application for such loan, as the case may be.",
+    "(C) Subparagraph (B) may be waived with respect to a spouse or former spouse if the employee or Member establishes to the satisfaction of the Executive Director of the Federal Retirement Thrift Investment Board that the whereabouts of such spouse or former spouse cannot be determined.",
+    "(8) Sums contributed under this section and earnings attributable to such sums may be invested and reinvested only in the Government Securities Investment Fund established under section 8438(b)(1)(A) of this title.",
+    "(c) The Executive Director of the Federal Retirement Thrift Investment Board may prescribe regulations to carry out this section."
+   ],
+   "note": "Same text as enacted (S. Con. Res. 142 made no change to this section).",
+   "why": [
+    {
+     "q": "To encourage all Federal employees to participate in retirement planning, the conference agreement follows the House committee bill and allows current CSRS employees to participate in the Thrift Savings Plan.",
+     "cite": "H.R. Conf. Rep. No. 99-606, reprinted in 1986 U.S.C.C.A.N. 1508, 1517 (joint explanatory statement)",
+     "file": "Part 3 › Reports › H.R. Conf. Rep. 99-606.pdf",
+     "href": "files/1986-HRept99-606-joint-statement-USCCAN.pdf"
+    },
+    {
+     "q": "Contributions by individuals under CSRS must be held in the Government Securities Investment Fund.",
+     "cite": "H.R. Conf. Rep. No. 99-606, reprinted in 1986 U.S.C.C.A.N. 1508, 1521 (joint explanatory statement)",
+     "file": "Part 3 › Reports › H.R. Conf. Rep. 99-606.pdf",
+     "prov": "(b)(8)",
+     "href": "files/1986-HRept99-606-joint-statement-USCCAN.pdf"
+    }
+   ]
+  }
+ ]
+}

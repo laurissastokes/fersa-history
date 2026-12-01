@@ -1,0 +1,9 @@
+# Notes for 5 U.S.C. § 8480 (Subpoena authority).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+111-31:
+  name: "Thrift Savings Plan Enhancement Act of 2009 (div. B of Pub. L. 111-31, § 107(a))"
+  effective: June 22, 2009

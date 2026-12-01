@@ -1,0 +1,123 @@
+# Notes for 5 U.S.C. § 8351 (Participation in the Thrift Savings Plan (CSRS)).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+99-335:
+  name: Federal Employees' Retirement System Act of 1986 (§ 206)
+  effective: "Jan. 1, 1987; first elections in the period beginning on or after July 1, 1987"
+  why:
+  - quote: "To encourage all Federal employees to participate in retirement planning, the conference agreement follows the House committee bill and allows current CSRS employees to participate in the Thrift Savings Plan."
+    cite: "H.R. Conf. Rep. No. 99-606, reprinted in 1986 U.S.C.C.A.N. 1508, 1517 (joint explanatory statement)"
+    link: files/1986-HRept99-606-joint-statement-USCCAN.pdf
+    in_zip: Part 3 › Reports › H.R. Conf. Rep. 99-606.pdf
+100-238:
+  name: FERS technical corrections (§ 111)
+  effective: as of Mar. 31, 1987
+  changed:
+  - added (c)
+  - redesignated former (c) as (d)
+101-335:
+  name: Thrift Savings Plan Technical Amendments Act of 1990
+  effective: "second TSP election period after July 17, 1990, or earlier by regulation"
+  why:
+  - quote: "clarifies the distinction between the date an annuity is purchased and the date an annuity commences; authorizes the Board to make cash payments to an employee who separates from Government service with a final TSP account balance of $3,500 or less and who does not select one of the other options available"
+    cite: "136 Cong. Rec. S9287–88 (daily ed. June 28, 1990) (statement of Sen. Pryor)"
+    link: files/1990-06-28-Cong-Rec-S9287.pdf
+    in_zip: "Part 5 › 1990 Thrift Savings Plan Technical Amendments › June 28 1990 - PL 101-335.pdf"
+    provision: (b)(8)–(10)
+  - quote: "The bill also allows CSRS participants to invest in the C and F funds. That restriction was originally intended to encourage Federal employees to switch into FERS."
+    cite: "136 Cong. Rec. S9287–88 (daily ed. June 28, 1990) (statement of Sen. Pryor)"
+    link: files/1990-06-28-Cong-Rec-S9287.pdf
+    in_zip: "Part 5 › 1990 Thrift Savings Plan Technical Amendments › June 28 1990 - PL 101-335.pdf"
+    provision: (b)(8) (repealed)
+102-183:
+  name: Intelligence Authorization Act, Fiscal Year 1992 (§ 308)
+  effective: as of Jan. 1, 1987; refunds adjusted for earnings
+  changed:
+  - added (d)
+  - redesignated former (d) as (e)
+102-484:
+  name: "National Defense Authorization Act for Fiscal Year 1993 (§ 4437)"
+  effective: separations after Dec. 31, 1993, or earlier by regulation
+103-353:
+  name: "Uniformed Services Employment and Reemployment Rights Act of 1994"
+  effective: Oct. 13, 1994, for reemployment after Aug. 2, 1990
+103-226:
+  name: Federal Workforce Restructuring Act of 1994
+  effective: Mar. 30, 1995, or earlier by regulation
+  flags:
+  - "§ 9(a)(6) says to change “nonforfeiture” to “nonforfeitable” in par. (7). The report calls it a typo fix, but par. (7) as enacted in 1990 already reads “nonforfeitable”, so there was nothing to change. The Code notes it could not be executed."
+  why:
+  - quote: "All TSP participants covered by CSRS will now be subject to the same withdrawal provisions."
+    cite: S. Rep. No. 103-223, at 7 (1994)
+    link: "https://www.govinfo.gov/content/pkg/SERIALSET-14221_00_00-005-0223-0000/pdf/SERIALSET-14221_00_00-005-0223-0000.pdf#page=9"
+    in_zip: "Part 5 › 1994 Workforce Restructuring Act › Senate Report 103-223.pdf"
+    caveat: "Describes S. 1535 as reported by the Senate committee, where this was § 8. It was enacted as § 9 of Pub. L. 103-226."
+  - quote: "make all of the withdrawal options set forth in 5 U.S.C. 8433(b) available to any TSP participant covered by CSRS who separates from Government service, regardless of eligibility for basic retirement benefits."
+    cite: Id. at 8
+    link: "https://www.govinfo.gov/content/pkg/SERIALSET-14221_00_00-005-0223-0000/pdf/SERIALSET-14221_00_00-005-0223-0000.pdf#page=10"
+    in_zip: "Part 5 › 1994 Workforce Restructuring Act › Senate Report 103-223.pdf"
+    provision: (b)(4)
+104-208:
+  name: "Omnibus Consolidated Appropriations Act, 1997 (Thrift Savings Plan Act of 1996, § 202)"
+  effective: "Sept. 30, 1996; withdrawals and elections from the date set by the Executive Director"
+  why:
+  - quote: "Section 202 includes technical amendments expanding the notice available to spouses of CSRS employees to apply to the new in-service withdrawals in the same manner it currently applies to loans."
+    cite: S. Rep. No. 104-274, at 5 (1996)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-104srpt274/pdf/CRPT-104srpt274.pdf#page=8"
+    in_zip: "Part 5 › 1996 Omnibus Consolidated Appropriations Act › Senate Report 104-274.pdf"
+    provision: (b)(5)
+    caveat: "Describes S. 1080 as reported by the Senate committee. Its provisions were later enacted as part of Pub. L. 104-208."
+  - quote: "This change would permit the Executive Director to determine a de minimis amount below which the account will automatically be disbursed."
+    cite: Id.
+    link: "https://www.govinfo.gov/content/pkg/CRPT-104srpt274/pdf/CRPT-104srpt274.pdf#page=8"
+    in_zip: "Part 5 › 1996 Omnibus Consolidated Appropriations Act › Senate Report 104-274.pdf"
+    provision: (b)(6)
+106-168:
+  name: Foster Care Independence Act of 1999 (title II, § 203)
+  effective: transfers before, on, or after Dec. 12, 1999
+  why:
+  - quote: "employees who transfer to the Board and commence participation in the Federal Reserve’s retirement plan may not withdraw the funds in their TSP accounts."
+    cite: H.R. Rep. No. 106-53, at 5 (1999)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-106hrpt53/pdf/CRPT-106hrpt53.pdf#page=5"
+    provision: (b)(9)
+    caveat: "Describes H.R. 807 (Federal Reserve Board Retirement Portability Act) as reported. It was enacted as title II of Pub. L. 106-168."
+106-554:
+  name: Consolidated Appropriations Act, 2001
+  notes:
+  - "Enacted by reference: H.R. 5666, set out in the appendix to the Act."
+  why_none: "The conference report says only that it “includes a new provision regarding limitations on Federal Thrift Savings Plan contributions” (H.R. Conf. Rep. No. 106-1033)."
+106-65:
+  name: National Defense Authorization Act for Fiscal Year 2000
+  effective: "180 days after Oct. 30, 2000 (as amended by Pub. L. 106-398), unless postponed"
+  notes:
+  - "Its redesignation of par. (11) as (8) repeats one Pub. L. 106-168 had already made, so only the change to (8)(A) is shown."
+  - The Code printed the (8)(A) change from its 2002 edition.
+107-304:
+  name: "Act to amend title 5 to allow catch-up contributions to the Thrift Savings Plan (no short title)"
+  effective: "at the earliest practicable date, as set by the Executive Director"
+  why:
+  - quote: "Congress must change laws limiting contributions to the TSP before eligible federal employees can take advantage of the catch-up provisions of the Tax Relief Act."
+    cite: H.R. Rep. No. 107-686, at 2 (2002)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-107hrpt686/pdf/CRPT-107hrpt686.pdf#page=2"
+    provision: (b)(2)(C)
+108-177:
+  name: Intelligence Authorization Act for Fiscal Year 2004
+  why:
+  - quote: "Generally, under current law, Federal employees can only contribute “basic pay” to their Thrift Savings Plans, not bonus monies."
+    cite: "H.R. Conf. Rep. No. 108-381, at 56 (2003) (joint explanatory statement)"
+    link: "https://www.govinfo.gov/content/pkg/CRPT-108hrpt381/pdf/CRPT-108hrpt381.pdf#page=56"
+    provision: (d)(2)
+  - quote: "Treating these performance bonuses as “basic pay” will permit these employees to take full advantage of their ability to contribute to their Thrift Savings Plans"
+    cite: Id. at 56–57
+    link: "https://www.govinfo.gov/content/pkg/CRPT-108hrpt381/pdf/CRPT-108hrpt381.pdf#page=56"
+    provision: (d)(2)
+108-469:
+  name: Thrift Savings Plan Open Elections Act of 2004
+  why:
+  - quote: "This legislation will allow TSP participants to make or modify their salary contributions at any time. Currently, Federal employees and members of the uniformed services who participate in the TSP are only provided two biannual periods to begin, adjust or end their contributions."
+    cite: "150 Cong. Rec. H10034 (daily ed. Nov. 19, 2004) (statement of Rep. Tom Davis, chairman, Committee on Government Reform)"
+    link: "https://www.govinfo.gov/content/pkg/CREC-2004-11-19/pdf/CREC-2004-11-19-pt1-PgH10033.pdf"
+    provision: (a)(2)

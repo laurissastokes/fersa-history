@@ -1,0 +1,311 @@
+[
+ {
+  "edition": "1994",
+  "expected_version": "102-572",
+  "best_match": "102-572",
+  "best_ratio": 0.95455,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 102-572",
+   "+++ U.S.C. 1994 ed.",
+   "-(e) A bankruptcy judge or magistrate judge who is covered by section 377 of title 28 or section 2(c) of the Retirement and Survivors' Annuities for Bankruptcy Judges and Magistrates Act of 1988 shall be excluded from the operation of this chapter, other than subchapters III and VII of such chapter, if the judge or magistrate judge notifies the Director of the Administrative Office of the United States Courts of an election of a retirement annuity under those provisions. Upon such election, the judge or magistrate judge shall be entitled to a lump-sum credit under section 8424 of this title.",
+   "+(e) A bankruptcy judge or magistrate who is covered by section 377 of title 28 or section 2(c) of the Retirement and Survivors' Annuities for Bankruptcy Judges and Magistrates Act of 1988 shall be excluded from the operation of this chapter, other than subchapters III and VII of such chapter, if the judge or magistrate notifies the Director of the Administrative Office of the United States Courts of an election of a retirement annuity under those provisions. Upon such election, the judge or magistrate shall be entitled to a lump-sum credit under section 8424 of this title."
+  ]
+ },
+ {
+  "edition": "1995",
+  "expected_version": "104-53",
+  "best_match": "104-53",
+  "best_ratio": 0.95652,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 104-53",
+   "+++ U.S.C. 1995 ed.",
+   "-(e) A bankruptcy judge or magistrate judge who is covered by section 377 of title 28 or section 2(c) of the Retirement and Survivors' Annuities for Bankruptcy Judges and Magistrates Act of 1988 shall be excluded from the operation of this chapter, other than subchapters III and VII of such chapter, if the judge or magistrate judge notifies the Director of the Administrative Office of the United States Courts of an election of a retirement annuity under those provisions. Upon such election, the judge or magistrate judge shall be entitled to a lump-sum credit under section 8424 of this title.",
+   "+(e) A bankruptcy judge or magistrate who is covered by section 377 of title 28 or section 2(c) of the Retirement and Survivors' Annuities for Bankruptcy Judges and Magistrates Act of 1988 shall be excluded from the operation of this chapter, other than subchapters III and VII of such chapter, if the judge or magistrate notifies the Director of the Administrative Office of the United States Courts of an election of a retirement annuity under those provisions. Upon such election, the judge or magistrate shall be entitled to a lump-sum credit under section 8424 of this title."
+  ]
+ },
+ {
+  "edition": "1996",
+  "expected_version": "104-186",
+  "best_match": "104-186",
+  "best_ratio": 0.95652,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 104-186",
+   "+++ U.S.C. 1996 ed.",
+   "-(e) A bankruptcy judge or magistrate judge who is covered by section 377 of title 28 or section 2(c) of the Retirement and Survivors' Annuities for Bankruptcy Judges and Magistrates Act of 1988 shall be excluded from the operation of this chapter, other than subchapters III and VII of such chapter, if the judge or magistrate judge notifies the Director of the Administrative Office of the United States Courts of an election of a retirement annuity under those provisions. Upon such election, the judge or magistrate judge shall be entitled to a lump-sum credit under section 8424 of this title.",
+   "+(e) A bankruptcy judge or magistrate who is covered by section 377 of title 28 or section 2(c) of the Retirement and Survivors' Annuities for Bankruptcy Judges and Magistrates Act of 1988 shall be excluded from the operation of this chapter, other than subchapters III and VII of such chapter, if the judge or magistrate notifies the Director of the Administrative Office of the United States Courts of an election of a retirement annuity under those provisions. Upon such election, the judge or magistrate shall be entitled to a lump-sum credit under section 8424 of this title."
+  ]
+ },
+ {
+  "edition": "1997",
+  "expected_version": "104-186",
+  "best_match": "104-186",
+  "best_ratio": 0.95652,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 104-186",
+   "+++ U.S.C. 1997 ed.",
+   "-(e) A bankruptcy judge or magistrate judge who is covered by section 377 of title 28 or section 2(c) of the Retirement and Survivors' Annuities for Bankruptcy Judges and Magistrates Act of 1988 shall be excluded from the operation of this chapter, other than subchapters III and VII of such chapter, if the judge or magistrate judge notifies the Director of the Administrative Office of the United States Courts of an election of a retirement annuity under those provisions. Upon such election, the judge or magistrate judge shall be entitled to a lump-sum credit under section 8424 of this title.",
+   "+(e) A bankruptcy judge or magistrate who is covered by section 377 of title 28 or section 2(c) of the Retirement and Survivors' Annuities for Bankruptcy Judges and Magistrates Act of 1988 shall be excluded from the operation of this chapter, other than subchapters III and VII of such chapter, if the judge or magistrate notifies the Director of the Administrative Office of the United States Courts of an election of a retirement annuity under those provisions. Upon such election, the judge or magistrate shall be entitled to a lump-sum credit under section 8424 of this title."
+  ]
+ },
+ {
+  "edition": "1998",
+  "expected_version": "105-274",
+  "best_match": "105-274",
+  "best_ratio": 0.95833,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 105-274",
+   "+++ U.S.C. 1998 ed.",
+   "-(e) A bankruptcy judge or magistrate judge who is covered by section 377 of title 28 or section 2(c) of the Retirement and Survivors' Annuities for Bankruptcy Judges and Magistrates Act of 1988 shall be excluded from the operation of this chapter, other than subchapters III and VII of such chapter, if the judge or magistrate judge notifies the Director of the Administrative Office of the United States Courts of an election of a retirement annuity under those provisions. Upon such election, the judge or magistrate judge shall be entitled to a lump-sum credit under section 8424 of this title.",
+   "+(e) A bankruptcy judge or magistrate who is covered by section 377 of title 28 or section 2(c) of the Retirement and Survivors' Annuities for Bankruptcy Judges and Magistrates Act of 1988 shall be excluded from the operation of this chapter, other than subchapters III and VII of such chapter, if the judge or magistrate notifies the Director of the Administrative Office of the United States Courts of an election of a retirement annuity under those provisions. Upon such election, the judge or magistrate shall be entitled to a lump-sum credit under section 8424 of this title."
+  ]
+ },
+ {
+  "edition": "1999",
+  "expected_version": "106-168",
+  "best_match": "106-168",
+  "best_ratio": 0.97143,
+  "identical": false,
+  "credit_missing": [],
+  "diff": [
+   "--- rebuilt after Pub. L. 106-168",
+   "+++ U.S.C. 1999 ed.",
+   "-(e) A bankruptcy judge or magistrate judge who is covered by section 377 of title 28 or section 2(c) of the Retirement and Survivors' Annuities for Bankruptcy Judges and Magistrates Act of 1988 shall be excluded from the operation of this chapter, other than subchapters III and VII of such chapter, if the judge or magistrate judge notifies the Director of the Administrative Office of the United States Courts of an election of a retirement annuity under those provisions. Upon such election, the judge or magistrate judge shall be entitled to a lump-sum credit under section 8424 of this title.",
+   "+(e) A bankruptcy judge or magistrate who is covered by section 377 of title 28 or section 2(c) of the Retirement and Survivors' Annuities for Bankruptcy Judges and Magistrates Act of 1988 shall be excluded from the operation of this chapter, other than subchapters III and VII of such chapter, if the judge or magistrate notifies the Director of the Administrative Office of the United States Courts of an election of a retirement annuity under those provisions. Upon such election, the judge or magistrate shall be entitled to a lump-sum credit under section 8424 of this title."
+  ]
+ },
+ {
+  "edition": "2000",
+  "expected_version": "106-168",
+  "best_match": "106-168",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2002",
+  "expected_version": "106-168",
+  "best_match": "106-168",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2003",
+  "expected_version": "106-168",
+  "best_match": "106-168",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2004",
+  "expected_version": "106-168",
+  "best_match": "106-168",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2005",
+  "expected_version": "106-168",
+  "best_match": "106-168",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2006",
+  "expected_version": "109-435",
+  "best_match": "109-435",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2007",
+  "expected_version": "109-435",
+  "best_match": "109-435",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2008",
+  "expected_version": "109-435",
+  "best_match": "109-435",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2009",
+  "expected_version": "109-435",
+  "best_match": "109-435",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2010",
+  "expected_version": "109-435",
+  "best_match": "109-435",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2011",
+  "expected_version": "109-435",
+  "best_match": "109-435",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2012",
+  "expected_version": "109-435",
+  "best_match": "109-435",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2013",
+  "expected_version": "109-435",
+  "best_match": "109-435",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2014",
+  "expected_version": "109-435",
+  "best_match": "109-435",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2015",
+  "expected_version": "109-435",
+  "best_match": "109-435",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2016",
+  "expected_version": "109-435",
+  "best_match": "109-435",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2017",
+  "expected_version": "109-435",
+  "best_match": "109-435",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2018",
+  "expected_version": "109-435",
+  "best_match": "109-435",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2019",
+  "expected_version": "109-435",
+  "best_match": "109-435",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2020",
+  "expected_version": "109-435",
+  "best_match": "109-435",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2021",
+  "expected_version": "109-435",
+  "best_match": "109-435",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2022",
+  "expected_version": "109-435",
+  "best_match": "109-435",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2023",
+  "expected_version": "109-435",
+  "best_match": "109-435",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2024",
+  "expected_version": "109-435",
+  "best_match": "109-435",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ },
+ {
+  "edition": "2025",
+  "expected_version": "109-435",
+  "best_match": "109-435",
+  "best_ratio": 1.0,
+  "identical": true,
+  "credit_missing": [],
+  "diff": []
+ }
+]

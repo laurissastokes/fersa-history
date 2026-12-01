@@ -1,0 +1,70 @@
+{
+ "note": null,
+ "versions": [
+  {
+   "label": "S. 1527, as introduced",
+   "date": "1985-07-30",
+   "file": "Part 1 › Bills › S 1527, 99th Cong., 1st Sess. (July 30 (legislative day, July 16), 1985).pdf",
+   "chamber": "Senate",
+   "id": "s1527_is",
+   "bill_secs": [
+    "8425"
+   ],
+   "lines": [
+    "§ 8425. Administrative provisions relating to payments and elections",
+    "(a) The Executive Director shall make or provide for payments and transfers in accordance with an election of a participant under section 8423 or 8424(b) of this title.",
+    "(b) Any election under section 8423 or 8424(b) of this title shall be in writing and shall be filed with the Executive Director in accordance with regulations prescribed by the Board.",
+    "(c) Notwithstanding any other provision of this section, an election or modification of an election under any provision of this subchapter shall not be effective if the election or modification would result in a violation of the terms of an applicable court decree of divorce, annulment, or legal separation, or the terms of any court order or court-approved property settlement agreement incident to a court decree of divorce, annulment, or legal separation, as determined by the Executive Director."
+   ],
+   "href": "files/1985-07-30-S1527-introduced.pdf"
+  },
+  {
+   "label": "S. 1527, as reported (S. Rept. 99-166)",
+   "date": "1985-10-30",
+   "file": "Part 1 › Bills › S 1527 [Report No. 99-166], 99th Cong., 1st Sess. (Oct. 30 (legislative day, Oct. 28), 1985).pdf",
+   "chamber": "Senate",
+   "note": "Reported with an amendment in the nature of a substitute. The struck-through original text matches the introduced bill (checked word by word, allowing for OCR noise in the struck type); the italic substitute is shown here.",
+   "id": "s1527_rs",
+   "bill_secs": [
+    "8425"
+   ],
+   "lines": [
+    "§ 8425. Administrative provisions relating to payments and elections",
+    "(a) The Executive Director shall make or provide for payments and transfers in accordance with an election of a participant under section 8423 or 8424(b) of this title.",
+    "(b) Any election under section 8423 or 8424(b) of this title shall be in writing and shall be filed with the Executive Director in accordance with regulations prescribed by the Executive Director.",
+    "(c) Notwithstanding any other provision of this section, an election or modification of an election under any provision of this subchapter shall not be effective if the election or modification would result in a violation of the terms of an applicable court decree of divorce, annulment, or legal separation, or the terms of any court order or court-approved property settlement agreement incident to a court decree of divorce, annulment, or legal separation, as determined by the Executive Director."
+   ],
+   "href": "files/1985-10-30-S1527-reported.pdf"
+  },
+  {
+   "label": "H.R. 2672, Senate amendment",
+   "date": "1985-11-14",
+   "file": "Part 1 › Bills › HR 2672, 99th Cong. 1st Sess. (Nov. 14 (legislative day, Nov. 12), 1985).pdf",
+   "chamber": "Senate",
+   "note": "The Senate passed H.R. 2672 with an amendment replacing its text with the Senate retirement bill. H.R. 2672 itself began as an unrelated House bill (Rep. Guarini, introduced June 5, 1985; passed the House July 8, 1985) to rename the New York International and Bulk Mail Center in Jersey City as the \"New Jersey International and Bulk Mail Center\" and to dedicate \"Michael McDermott Place\". A similar naming bill, H.R. 593, had passed the House in the 98th Congress (June 6, 1983). Both are in Part 1 › Bills; the June 5, 1985 file is labeled \"HR 2762\" but the bill printed is H.R. 2672.",
+   "id": "hr2672_eas",
+   "bill_secs": [
+    "8425"
+   ],
+   "lines": [
+    "§ 8425. Administrative provisions relating to payments and elections",
+    "(a) The Executive Director shall make or provide for payments and transfers in accordance with an election of a participant under section 8423 or 8424(b) of this title.",
+    "(b) Any election under section 8423 or 8424(b) of this title shall be in writing and shall be filed with the Executive Director in accordance with regulations prescribed by the Executive Director.",
+    "(c) Notwithstanding any other provision of this section, an election or modification of an election under any provision of this subchapter shall not be effective if the election or modification would result in a violation of the terms of an applicable court decree of divorce, annulment, or legal separation, or the terms of any court order or court-approved property settlement agreement incident to a court decree of divorce, annulment, or legal separation, as determined by the Executive Director."
+   ],
+   "href": "files/1985-11-14-HR2672-Senate-amendment.pdf"
+  },
+  {
+   "id": "conf",
+   "label": "Conference agreement (H. Rept. 99-606)",
+   "date": "1986-05-16",
+   "chamber": "Conference",
+   "lines": [
+    "§ 8436. Administrative provisions",
+    "(a) The Executive Director shall make or provide for payments and transfers in accordance with an election of an employee or Member under section 8433 or 8434(b) of this title or, if applicable, in accordance with section 8435 of this title.",
+    "(b) Any election, change of election, or modification of a deferred annuity commencement date made under this subchapter shall be in writing and shall be filed with the Executive Director in accordance with regulations prescribed by the Executive Director."
+   ],
+   "note": "Same text as enacted (S. Con. Res. 142 made no change to this section)."
+  }
+ ]
+}

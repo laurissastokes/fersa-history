@@ -1,0 +1,43 @@
+{
+ "note": null,
+ "versions": [
+  {
+   "label": "H.R. 3660, as introduced",
+   "date": "1985-10-31",
+   "file": "Part 1 › Bills › HR 3660, 99th Cong., 1st Sess. (Oct. 31, 1985).pdf",
+   "chamber": "House",
+   "id": "hr3660_ih",
+   "bill_secs": [
+    "8471"
+   ],
+   "lines": [
+    "§ 8471. Definitions",
+    "For the purpose of this subchapter—",
+    "(1) the term \"participant\" means an individual for whom an account has been established under section 8435 of this title;",
+    "(2) the term \"beneficiary\" means an individual (other than a participant) entitled to payment from the Thrift Savings Fund under subchapter III of this chapter;",
+    "(3) the term \"Board\" means the Federal Retirement Thrift Investment Board established under section 8472 of this title;",
+    "(4) the term \"Council\" means the Employee Thrift Advisory Council established under section 8473 of this title;",
+    "(5) the term \"Thrift Savings Fund\" means the Thrift Savings Fund established under section 8434 of this title;",
+    "(6) the term \"person\" means an individual, part- nership, joint venture, corporation, mutual company, joint-stock company, trust, estate, unincorporated organization, association, or labor organization; and",
+    "(7) the term \"court\" means any court of the United States."
+   ],
+   "href": "files/1985-10-31-HR3660-introduced.pdf"
+  },
+  {
+   "id": "conf",
+   "label": "Conference agreement (H. Rept. 99-606)",
+   "date": "1986-05-16",
+   "chamber": "Conference",
+   "lines": [
+    "§ 8471. Definitions",
+    "For the purposes of this subchapter—",
+    "(1) the term \"beneficiary\" means an individual (other than a participant) entitled to payment from the Thrift Savings Fund under subchapter III of this chapter;",
+    "(2) the term \"Council\" means the Employee Thrift Advisory Council established under section 8473 of this title;",
+    "(3) the term \"participant\" means an individual for whom an account has been established under section 8439 of this title;",
+    "(4) the term \"person\" means an individual, partnership, joint venture, corporation, mutual company, joint-stock company, trust, estate, unincorporated organization, association, or labor organization; and",
+    "(5) the term \"Thrift Savings Fund\" means the Thrift Savings Fund established under section 8437 of this title."
+   ],
+   "note": "Same text as enacted (S. Con. Res. 142 made no change to this section)."
+  }
+ ]
+}

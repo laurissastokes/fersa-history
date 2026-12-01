@@ -1,0 +1,53 @@
+[
+ {
+  "law": "106-554",
+  "date": "2000-12-21",
+  "effective": "pay periods beginning in fiscal year 2001 (table)",
+  "cite": "114 Stat. 2763, 2763A-234",
+  "lines": [
+   "§ 8440f. Maximum percentage allowable for certain participants",
+   "The maximum percentage allowable under this section shall be determined in accordance with the following table:",
+   "[table] In the case of a pay period beginning in fiscal year: | The maximum percentage allowable is:",
+   "[table] 2001 | 6",
+   "[table] 2002 | 7",
+   "[table] 2003 | 8",
+   "[table] 2004 | 9",
+   "[table] 2005 | 10",
+   "[table] 2006 or thereafter | 100."
+  ],
+  "log": []
+ },
+ {
+  "law": "107-304",
+  "date": "2002-11-27",
+  "cite": "116 Stat. 2363",
+  "effective": "earliest practicable date set by the Executive Director",
+  "note": null,
+  "lines": [
+   "§ 8440f. Maximum percentage allowable for certain participants",
+   "(a) The maximum percentage allowable under this section shall be determined in accordance with the following table:",
+   "[table] In the case of a pay period beginning in fiscal year: | The maximum percentage allowable is:",
+   "[table] 2001 | 6",
+   "[table] 2002 | 7",
+   "[table] 2003 | 8",
+   "[table] 2004 | 9",
+   "[table] 2005 | 10",
+   "[table] 2006 or thereafter | 100.",
+   "(b) Notwithstanding any limitation under this section, an eligible participant (as defined by section 414(v) of the Internal Revenue Code of 1986) may make such additional contributions to the Thrift Savings Fund as are permitted by such section 414(v) and regulations of the Executive Director consistent therewith."
+  ],
+  "log": [
+   {
+    "law": "107-304",
+    "prov": "§1(b)(2)(A)",
+    "desc": "struck \"The maximum\" and inserted \"(a) The maximum\"",
+    "status": "executed"
+   },
+   {
+    "law": "107-304",
+    "prov": "§1(b)(2)(B)",
+    "desc": "added subsec. (b)",
+    "status": "executed"
+   }
+  ]
+ }
+]

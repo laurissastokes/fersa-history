@@ -1,0 +1,9 @@
+# Built site (GitHub builds it; run python build.py to preview locally)
+_site/
+# Downloads made by tools/fetch_sources.py
+.cache/
+# PDFs not yet cleared for public posting; see README.md, "Files kept out of the public site"
+optional-files/
+__pycache__/
+*.pyc
+.DS_Store

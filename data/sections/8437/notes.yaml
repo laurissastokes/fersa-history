@@ -1,0 +1,39 @@
+# Notes for 5 U.S.C. § 8437 (Thrift Savings Fund).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+99-335:
+  name: Federal Employees' Retirement System Act of 1986
+100-238:
+  name: FERS technical corrections
+  effective: "§ 117: Feb. 1, 1988"
+103-226:
+  name: Federal Workforce Restructuring Act of 1994
+  effective: Mar. 30, 1995, or earlier by regulation
+103-358:
+  name: Child Abuse Accountability Act
+  notes:
+  - "5 U.S.C. 8345 note: applies to legal process or notice received on or after Oct. 14, 1994."
+  why:
+  - quote: "H.R. 3694, as amended, also waives the general anti-alienation protection provisions applicable to monies deposited in the Thrift Savings Fund to permit garnishments for the enforcement of judgments for the physical, sexual, or emotional abuse of a child."
+    cite: "140 Cong. Rec. H— (daily ed. Sept. 19, 1994) (statement of Rep. Norton). The online daily edition prints no page number."
+    link: "https://www.govinfo.gov/content/pkg/CREC-1994-09-19/html/CREC-1994-09-19-pt1-PgH26.htm"
+111-31:
+  name: Thrift Savings Plan Enhancement Act of 2009
+  flags:
+  - "The law quotes the text to be struck as “a judgment for the physically, sexually, …”; the section reads “a judgment for physically, sexually, …”. The Code makes the substitution as the probable intent of Congress, and so does this text."
+112-267:
+  name: "An Act to make Thrift Savings Fund accounts subject to Federal tax levies (H.R. 4365)"
+  why:
+  - quote: "H.R. 4365 provides the Internal Revenue Service (IRS) explicit authority to levy an individual’s Thrift Savings Plan (TSP) account."
+    cite: H.R. Rep. No. 112-630, at 2 (2012)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-112hrpt630/pdf/CRPT-112hrpt630.pdf#page=2"
+  - quote: "In the absence of such explicit authorization in title 5, the Federal Retirement Thrift Investment Board has not honored notice of levies against TSP accounts."
+    cite: Id.
+    link: "https://www.govinfo.gov/content/pkg/CRPT-112hrpt630/pdf/CRPT-112hrpt630.pdf#page=2"
+115-397:
+  name: Congressional Accountability Act of 1995 Reform Act
+  notes:
+  - "2 U.S.C. 1415 note: applies to claims made on or after Dec. 21, 2018."

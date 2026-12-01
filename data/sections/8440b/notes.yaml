@@ -1,0 +1,69 @@
+# Notes for 5 U.S.C. § 8440b (Bankruptcy judges and magistrate judges).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+100-659:
+  name: "Retirement and Survivors' Annuities for Bankruptcy Judges and Magistrates Act of 1988 (§ 7)"
+  effective: Nov. 15, 1988
+  notes:
+  - "Enacted as a second “§ 8440a”; another § 8440a (justices and judges, Pub. L. 100-654) had been added the day before. Renumbered § 8440b in 1990."
+  support:
+  - label: Hearing record (not excerpted)
+    href: files/1988-PL100-659-hearings.pdf
+101-335:
+  name: Thrift Savings Plan Technical Amendments Act of 1990
+  effective: "renumbering on enactment; other changes as of the second TSP election period after July 17, 1990, or earlier by regulation"
+  notes:
+  - "Renumbered this section from the second § 8440a to § 8440b (§ 9)."
+  why:
+  - quote: "authorizes the Board to make cash payments to an employee who separates from Government service with a final TSP account balance of $3,500 or less and who does not select one of the other options available"
+    cite: "136 Cong. Rec. S9287–88 (daily ed. June 28, 1990) (statement of Sen. Pryor)"
+    link: files/1990-06-28-Cong-Rec-S9287.pdf
+    in_zip: "Part 5 › 1990 Thrift Savings Plan Technical Amendments › June 28 1990 - PL 101-335.pdf"
+    provision: (b)(8), (9)
+  - quote: "The bill also allows CSRS participants to invest in the C and F funds. That restriction was originally intended to encourage Federal employees to switch into FERS."
+    cite: "136 Cong. Rec. S9287–88 (daily ed. June 28, 1990) (statement of Sen. Pryor)"
+    link: files/1990-06-28-Cong-Rec-S9287.pdf
+    in_zip: "Part 5 › 1990 Thrift Savings Plan Technical Amendments › June 28 1990 - PL 101-335.pdf"
+    provision: (b)(7) (struck)
+    caveat: "Speaks of CSRS participants; the judges' sections carried the same G Fund-only rule, which the same section of the bill removed."
+103-226:
+  name: Federal Workforce Restructuring Act of 1994
+  effective: Mar. 30, 1995, or earlier by regulation
+  flags:
+  - "§ 9(f)(5)(B) says to strike “and (c), as applicable”; the text reads “or (c), as applicable”. Applied as the Code does (probable intent)."
+  why:
+  - quote: "Subsection (f) of section 8 amends section 8440b of title 5, relating to TSP participation by bankruptcy judges and magistrates, to provide that all TSP withdrawal options are available to such judges upon the occurrence of any of the events that entitle them to withdraw their TSP accounts."
+    cite: S. Rep. No. 103-223, at 9 (1994)
+    link: "https://www.govinfo.gov/content/pkg/SERIALSET-14221_00_00-005-0223-0000/pdf/SERIALSET-14221_00_00-005-0223-0000.pdf#page=11"
+    in_zip: "Part 5 › 1994 Workforce Restructuring Act › Senate Report 103-223.pdf"
+    caveat: "Describes S. 1535 as reported by the Senate committee, where this was § 8. It was enacted as § 9 of Pub. L. 103-226."
+104-208:
+  name: "Omnibus Consolidated Appropriations Act, 1997 (Thrift Savings Plan provisions)"
+  effective: Sept. 30, 1996
+  flags:
+  - "§ 205(b)(2)(B) quotes “…available under subsection (b)”; the text reads “under such subsection (b)”. Applied as the Code does (probable intent)."
+  why:
+  - quote: "Section 205 would eliminate the requirement that the Executive Director automatically pay, upon separation, a nonforfeitable account balance of $3,500 or less where FERS employees who are justices or judges as defined by section 451 of title 28, bankruptcy judges and magistrates, or Court of Federal Claims judges, fail to make a valid withdrawal election"
+    cite: S. Rep. No. 104-274, at 7 (1996)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-104srpt274/pdf/CRPT-104srpt274.pdf#page=10"
+    in_zip: "Part 5 › 1996 Omnibus Consolidated Appropriations Act › Senate Report 104-274.pdf"
+    provision: (b)(8)
+    caveat: "Describes S. 1080 as reported by the Senate committee. Its provisions were later enacted as part of Pub. L. 104-208."
+101-650:
+  name: "Judicial Improvements Act of 1990, § 321 (title change to “magistrate judge”)"
+  notes:
+  - "Section 321 made every reference in law to a U.S. magistrate a reference to a magistrate judge; it did not amend this section’s words. The Code’s editors first printed the new title here in the 2000 edition, and only at the places listed in the Code’s Change of Name note. This step is shown after the 1996 amendments, where the Code put it, so that later amendments line up."
+106-554:
+  name: Consolidated Appropriations Act, 2001
+108-469:
+  name: Thrift Savings Plan Open Elections Act of 2004
+  notes:
+  - "Section 3(2) finished the “magistrate judge” change at the places the Code’s editors had left alone."
+  why:
+  - quote: "This legislation will allow TSP participants to make or modify their salary contributions at any time. Currently, Federal employees and members of the uniformed services who participate in the TSP are only provided two biannual periods to begin, adjust or end their contributions."
+    cite: "150 Cong. Rec. H10034 (daily ed. Nov. 19, 2004) (statement of Rep. Tom Davis, chairman, Committee on Government Reform)"
+    link: "https://www.govinfo.gov/content/pkg/CREC-2004-11-19/pdf/CREC-2004-11-19-pt1-PgH10033.pdf"
+    provision: (a)(2)

@@ -1,0 +1,50 @@
+# Notes for 5 U.S.C. § 8440d (Judges of the United States Court of Appeals for Veterans Claims).
+# One entry per law, in the order the law changed this section. Keys a law can have:
+#   name, effective, changed, notes, flags, why, why_none, support
+# A why entry has: quote (required), cite (required), link, in_zip, provision, caveat.
+# Keep quotes short and exact; cite the page. See README.md, 'Adding an explanation'.
+
+102-82:
+  name: Veterans' Judicial Review Amendments of 1991 (§ 5)
+  effective: Aug. 6, 1991
+  notes:
+  - "Enacted as § 8440c; the Claims Court judges section was then numbered § 8440b. Renumbered § 8440d in Dec. 1991."
+  - "Judges serving on Aug. 6, 1991, could make a first election within 60 days (§ 5(b), set out as a note)."
+  support:
+  - label: Hearing record (not excerpted)
+    href: files/1991-PL102-82-hearings.pdf
+102-198:
+  name: "Technical corrections to the Judicial Improvements Act of 1990"
+  notes:
+  - Renumbered this section § 8440d.
+  flags:
+  - "As enacted, § 7(c)(4)(A) said to redesignate the section “as section 2440d”. Pub. L. 102-378 § 5(d)(1) (Oct. 2, 1992) changed that to “8440d”, effective as of Dec. 9, 1991. Shown with the correction."
+103-226:
+  name: Federal Workforce Restructuring Act of 1994
+  effective: Mar. 30, 1995, or earlier by regulation
+  why:
+  - quote: "Subsection (h) of section 8 amends section 8440d of title 5, relating to TSP participation by judges of the United States Court of Veterans Appeals, to provide that all TSP withdrawal options are available to such judges upon the occurrence of any of the events that entitle them to withdraw their TSP accounts."
+    cite: S. Rep. No. 103-223, at 9–10 (1994)
+    link: "https://www.govinfo.gov/content/pkg/SERIALSET-14221_00_00-005-0223-0000/pdf/SERIALSET-14221_00_00-005-0223-0000.pdf#page=11"
+    in_zip: "Part 5 › 1994 Workforce Restructuring Act › Senate Report 103-223.pdf"
+    caveat: "Describes S. 1535 as reported by the Senate committee, where this was § 8. It was enacted as § 9 of Pub. L. 103-226."
+105-368:
+  name: "Veterans Programs Enhancement Act of 1998 (§ 512: court renamed)"
+  effective: "Mar. 1, 1999 (first day of the first month beginning more than 90 days after enactment)"
+  why:
+  - quote: "The Court is often perceived as being part of the Department of Veterans Affairs, a mistake made even within the Judicial Branch of the government."
+    cite: H.R. Rep. No. 105-627, at 8 (1998)
+    link: "https://www.govinfo.gov/content/pkg/CRPT-105hrpt627/pdf/CRPT-105hrpt627.pdf#page=8"
+    caveat: "Explains the renaming in § 321 of H.R. 4110 as reported; enacted as § 512 of Pub. L. 105-368, which amended this section to match."
+106-361:
+  name: "Act to allow rollovers into the Thrift Savings Plan and to end certain waiting periods (H.R. 208; no short title)"
+  effective: "earliest practicable date after Sept. 30, 2000, as set by the Executive Director"
+106-554:
+  name: Consolidated Appropriations Act, 2001
+108-469:
+  name: Thrift Savings Plan Open Elections Act of 2004
+  why:
+  - quote: "This legislation will allow TSP participants to make or modify their salary contributions at any time. Currently, Federal employees and members of the uniformed services who participate in the TSP are only provided two biannual periods to begin, adjust or end their contributions."
+    cite: "150 Cong. Rec. H10034 (daily ed. Nov. 19, 2004) (statement of Rep. Tom Davis, chairman, Committee on Government Reform)"
+    link: "https://www.govinfo.gov/content/pkg/CREC-2004-11-19/pdf/CREC-2004-11-19-pt1-PgH10033.pdf"
+    provision: (a)(2)
