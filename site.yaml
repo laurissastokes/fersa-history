@@ -2,3 +2,11 @@
 # repository: the GitHub "owner/name" of this repository. Used for the "Suggest an explanation" links.
 # If you rename the repository, change it here too.
 repository: laurissastokes/fersa-history
+
+# PDFs the notes cite but that are not posted publicly (see README, "Files kept out of the public site").
+# Their quotations and cites still appear on the site, without a link. To publish one, upload it to
+# files/ and delete its line here.
+withheld_files:
+- 1986-HRept99-606-joint-statement-USCCAN.pdf
+- 1988-PL100-659-hearings.pdf
+- 1991-PL102-82-hearings.pdf

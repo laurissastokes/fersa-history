@@ -127,7 +127,8 @@ repository's public site, so it can be decided separately whether to post them:
 - `1988-PL100-659-hearings.pdf` and `1991-PL102-82-hearings.pdf`: hearing records, listed as supporting
   material. Without the files, they are named on the site as "not online".
 
-To publish one, move it into `files/`. The links come back on the next build automatically.
+They are listed under `withheld_files` in `site.yaml`. To publish one, upload it to `files/` and delete its line
+there; the links come back on the next build.
 
 ## A new amending law
 

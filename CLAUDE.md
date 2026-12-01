@@ -10,8 +10,8 @@ changes in plain terms and keep edits to the data files reviewable.
 - `python build.py` → `_site/` (needs PyYAML). CI does the same on push to `main`
   (`.github/workflows/pages.yml`) and deploys to Pages.
 - `build.py` validates every `notes.yaml` and stops with a readable list of problems. Links to
-  `files/...` that don't exist are dropped (shown as plain text) if the file is parked in
-  `optional-files/`; otherwise they are an error.
+  `files/...` that don't exist are dropped (shown as plain text) if the file is listed under
+  `withheld_files` in `site.yaml`; otherwise they are an error.
 - The template has two placeholders: `__DATA__` (JSON for all sections) and `__REPO__` (from `site.yaml`).
   Views are hash routes: `#home`, `#s<num>`, `#s<num>-<versionIndex>`, `#laws`, `#law-<law>`, `#search`.
   Home page uses the "statute book" skin; other views use the Capitol-blue skin (`body[data-view]`).

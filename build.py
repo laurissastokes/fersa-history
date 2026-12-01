@@ -31,6 +31,7 @@ BILL_SHORT = {'s1527_is': 'S. 1527 (introduced)', 's1527_rs': 'S. 1527 (reported
 LAW_KEYS = {'name', 'effective', 'changed', 'notes', 'flags', 'why', 'why_none', 'support'}
 WHY_KEYS = {'quote', 'cite', 'link', 'in_zip', 'provision', 'caveat'}
 problems = []
+WITHHELD = set()   # from site.yaml: withheld_files
 
 
 def problem(where, msg):
@@ -89,7 +90,7 @@ def check_notes(num, notes, laws):
             link = str(w.get('link') or '')
             if link and not link.startswith(('http://', 'https://')):
                 fn = link.split('#')[0]
-                if not os.path.exists(os.path.join(ROOT, fn)) and not os.path.exists(os.path.join(ROOT, 'optional-files', os.path.basename(fn))):
+                if not os.path.exists(os.path.join(ROOT, fn)) and os.path.basename(fn) not in WITHHELD:
                     problem(f'{where}, {law}, why #{n}', f'link "{link}" is not a web address and there is no such file in the repository')
             ent = {'q': str(w.get('quote', '')).strip(), 'cite': str(w.get('cite', '')).strip()}
             if link.startswith(('http://', 'https://')):
@@ -216,6 +217,7 @@ def drop_missing_files(obj):
 
 def main():
     site = load_yaml(os.path.join(ROOT, 'site.yaml')) or {}
+    WITHHELD.update(str(x) for x in as_list(site.get('withheld_files')))
     order = load_yaml(os.path.join(ROOT, 'data', 'sections.yaml')) or []
     secs = []
     for n, s in enumerate(order, 1):
